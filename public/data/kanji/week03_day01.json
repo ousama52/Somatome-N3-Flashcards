@@ -1,0 +1,182 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 3,
+  "day": 1,
+  "sections": [
+    {
+      "name": "要冷蔵",
+      "type": "kanji",
+      "page": 45,
+      "cards": [
+        {
+          "id": "kanji_w03_d01_001",
+          "type": "kanji",
+          "kanji": "必要(な)",
+          "reading": "ひつよう",
+          "english": "necessary",
+          "burmese": "လိုအပ်သော"
+        },
+        {
+          "id": "kanji_w03_d01_002",
+          "type": "kanji",
+          "kanji": "要る",
+          "reading": "いる",
+          "english": "need",
+          "burmese": "လိုအပ်သည်"
+        },
+        {
+          "id": "kanji_w03_d01_003",
+          "type": "kanji",
+          "kanji": "重要(な)",
+          "reading": "じゅうよう",
+          "english": "important",
+          "burmese": "အရေးကြီးသော"
+        },
+        {
+          "id": "kanji_w03_d01_004",
+          "type": "kanji",
+          "kanji": "冷房",
+          "reading": "れいぼう",
+          "english": "air-conditioning",
+          "burmese": "လေအေးပေးစနစ်"
+        },
+        {
+          "id": "kanji_w03_d01_005",
+          "type": "kanji",
+          "kanji": "冷たい",
+          "reading": "つめたい",
+          "english": "cold",
+          "burmese": "အေးသော"
+        },
+        {
+          "id": "kanji_w03_d01_006",
+          "type": "kanji",
+          "kanji": "冷やす",
+          "reading": "ひやす",
+          "english": "cool",
+          "burmese": "အအေးခံသည်၊ အေးအောင်လုပ်သည်"
+        },
+        {
+          "id": "kanji_w03_d01_007",
+          "type": "kanji",
+          "kanji": "冷える",
+          "reading": "ひえる",
+          "english": "become cold",
+          "burmese": "အေးလာသည်"
+        },
+        {
+          "id": "kanji_w03_d01_008",
+          "type": "kanji",
+          "kanji": "冷める",
+          "reading": "さめる",
+          "english": "cool down",
+          "burmese": "အေးသွားသည် (အပူလျော့သည်)"
+        },
+        {
+          "id": "kanji_w03_d01_009",
+          "type": "kanji",
+          "kanji": "冷ます",
+          "reading": "さます",
+          "english": "cool something",
+          "burmese": "အေးအောင်ချသည် (အပူကိုလျှော့သည်)"
+        },
+        {
+          "id": "kanji_w03_d01_010",
+          "type": "kanji",
+          "kanji": "冷蔵庫",
+          "reading": "れいぞうこ",
+          "english": "a refrigerator",
+          "burmese": "ရေခဲသေတ္တာ"
+        },
+        {
+          "id": "kanji_w03_d01_011",
+          "type": "kanji",
+          "kanji": "冷凍庫",
+          "reading": "れいとうこ",
+          "english": "a freezer",
+          "burmese": "အေးခဲသေတ္တာ (ဖရီဇာ)"
+        },
+        {
+          "id": "kanji_w03_d01_012",
+          "type": "kanji",
+          "kanji": "凍る",
+          "reading": "こおる",
+          "english": "freeze",
+          "burmese": "အေးခဲသည်"
+        },
+        {
+          "id": "kanji_w03_d01_013",
+          "type": "kanji",
+          "kanji": "金庫",
+          "reading": "きんこ",
+          "english": "a safe",
+          "burmese": "မီးခံသေတ္တာ"
+        },
+        {
+          "id": "kanji_w03_d01_014",
+          "type": "kanji",
+          "kanji": "車庫",
+          "reading": "しゃこ",
+          "english": "a garage",
+          "burmese": "ကားရုံ (ဂိုဒေါင်)"
+        },
+        {
+          "id": "kanji_w03_d01_015",
+          "type": "kanji",
+          "kanji": "召し上がる",
+          "reading": "めしあがる",
+          "english": "eat (polite form)",
+          "burmese": "သုံးဆောင်သည် (ယဉ်ကျေးသောအသုံး)"
+        },
+        {
+          "id": "kanji_w03_d01_016",
+          "type": "kanji",
+          "kanji": "保存する",
+          "reading": "ほぞんする",
+          "english": "preserve",
+          "burmese": "သိမ်းဆည်းသည်"
+        },
+        {
+          "id": "kanji_w03_d01_017",
+          "type": "kanji",
+          "kanji": "ご存じです",
+          "reading": "ごぞんじです",
+          "english": "know (humble form)",
+          "burmese": "သိရှိသည် (ရိုသေသောအသုံး)"
+        },
+        {
+          "id": "kanji_w03_d01_018",
+          "type": "kanji",
+          "kanji": "存じません",
+          "reading": "ぞんじません",
+          "english": "I do not know",
+          "burmese": "မသိပါ (နှိမ့်ချသောအသုံး)"
+        },
+        {
+          "id": "kanji_w03_d01_019",
+          "type": "kanji",
+          "kanji": "必要(な)",
+          "reading": "ひつよう",
+          "english": "necessary",
+          "burmese": "လိုအပ်သော"
+        },
+        {
+          "id": "kanji_w03_d01_020",
+          "type": "kanji",
+          "kanji": "必死(に)",
+          "reading": "ひっし",
+          "english": "desperate(ly)",
+          "burmese": "အပတ်တကုတ် (အသည်းအသန်)"
+        },
+        {
+          "id": "kanji_w03_d01_021",
+          "type": "kanji",
+          "kanji": "必ず",
+          "reading": "かならず",
+          "english": "always / certainly",
+          "burmese": "မုချ၊ သေချာပေါက်"
+        }
+      ]
+    }
+  ]
+}

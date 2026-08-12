@@ -1,0 +1,126 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 6,
+  "day": 1,
+  "sections": [
+    {
+      "name": "天気予報",
+      "type": "kanji",
+      "page": 93,
+      "cards": [
+        {
+          "id": "kanji_w06_d01_001",
+          "type": "kanji",
+          "kanji": "予報",
+          "reading": "よほう",
+          "english": "a forecast",
+          "burmese": "ကြိုတင်ခန့်မှန်းချက်"
+        },
+        {
+          "id": "kanji_w06_d01_002",
+          "type": "kanji",
+          "kanji": "報告",
+          "reading": "ほうこく",
+          "english": "a report",
+          "burmese": "အစီရင်ခံစာ"
+        },
+        {
+          "id": "kanji_w06_d01_003",
+          "type": "kanji",
+          "kanji": "晴れる",
+          "reading": "はれる",
+          "english": "be sunny",
+          "burmese": "နေသာသည်"
+        },
+        {
+          "id": "kanji_w06_d01_004",
+          "type": "kanji",
+          "kanji": "晴れ",
+          "reading": "はれ",
+          "english": "fine weather",
+          "burmese": "နေသာခြင်း၊ ရာသီဥတုသာယာခြင်း"
+        },
+        {
+          "id": "kanji_w06_d01_005",
+          "type": "kanji",
+          "kanji": "雲",
+          "reading": "くも",
+          "english": "clouds",
+          "burmese": "တိမ်"
+        },
+        {
+          "id": "kanji_w06_d01_006",
+          "type": "kanji",
+          "kanji": "吹く",
+          "reading": "ふく",
+          "english": "blow",
+          "burmese": "(လေ)တိုက်သည်၊ မှုတ်သည်"
+        },
+        {
+          "id": "kanji_w06_d01_007",
+          "type": "kanji",
+          "kanji": "暖房",
+          "reading": "だんぼう",
+          "english": "a heater",
+          "burmese": "အပူပေးစက်"
+        },
+        {
+          "id": "kanji_w06_d01_008",
+          "type": "kanji",
+          "kanji": "暖かい",
+          "reading": "あたたかい",
+          "english": "warm",
+          "burmese": "နွေးထွေးသော"
+        },
+        {
+          "id": "kanji_w06_d01_009",
+          "type": "kanji",
+          "kanji": "雪",
+          "reading": "ゆき",
+          "english": "snow",
+          "burmese": "နှင်း"
+        },
+        {
+          "id": "kanji_w06_d01_010",
+          "type": "kanji",
+          "kanji": "地震",
+          "reading": "じしん",
+          "english": "an earthquake",
+          "burmese": "ငလျင်"
+        },
+        {
+          "id": "kanji_w06_d01_011",
+          "type": "kanji",
+          "kanji": "震度",
+          "reading": "しんど",
+          "english": "seismic intensity",
+          "burmese": "ငလျင်ပြင်းအား"
+        },
+        {
+          "id": "kanji_w06_d01_012",
+          "type": "kanji",
+          "kanji": "電波",
+          "reading": "でんぱ",
+          "english": "electromagnetic wave",
+          "burmese": "ရေဒီယိုလှိုင်း (လျှပ်စစ်သံလိုက်လှိုင်း)"
+        },
+        {
+          "id": "kanji_w06_d01_013",
+          "type": "kanji",
+          "kanji": "波",
+          "reading": "なみ",
+          "english": "a wave",
+          "burmese": "လှိုင်း"
+        },
+        {
+          "id": "kanji_w06_d01_014",
+          "type": "kanji",
+          "kanji": "津波",
+          "reading": "つなみ",
+          "english": "tsunami",
+          "burmese": "ဆူနာမီ"
+        }
+      ]
+    }
+  ]
+}

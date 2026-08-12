@@ -1,0 +1,17 @@
+{
+  "weeks": [
+    {
+      "week": 2,
+      "days": [
+        { "day": 1, "file": "week02_day01.json", "cards": 1 }
+      ]
+    },
+    {
+      "week": 1,
+      "days": [
+        { "day": 2, "file": "week01_day02.json", "cards": 1 },
+        { "day": 1, "file": "week01_day01.json", "cards": 2 }
+      ]
+    }
+  ]
+}

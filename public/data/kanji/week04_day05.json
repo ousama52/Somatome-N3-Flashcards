@@ -1,0 +1,190 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 4,
+  "day": 5,
+  "sections": [
+    {
+      "name": "注文",
+      "type": "kanji",
+      "page": 69,
+      "cards": [
+        {
+          "id": "kanji_w04_d05_001",
+          "type": "kanji",
+          "kanji": "届ける",
+          "reading": "とどける",
+          "english": "deliver",
+          "burmese": "ပို့ဆောင်ပေးသည်"
+        },
+        {
+          "id": "kanji_w04_d05_002",
+          "type": "kanji",
+          "kanji": "届く",
+          "reading": "とどく",
+          "english": "arrive (mail)",
+          "burmese": "ရောက်ရှိလာသည် (စာ၊ ပစ္စည်း)"
+        },
+        {
+          "id": "kanji_w04_d05_003",
+          "type": "kanji",
+          "kanji": "自宅",
+          "reading": "じたく",
+          "english": "one's house / home",
+          "burmese": "မိမိနေအိမ်"
+        },
+        {
+          "id": "kanji_w04_d05_004",
+          "type": "kanji",
+          "kanji": "宅配",
+          "reading": "たくはい",
+          "english": "deliver to someone's house",
+          "burmese": "အိမ်တိုင်ရာရောက်ပို့ဆောင်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_005",
+          "type": "kanji",
+          "kanji": "お宅",
+          "reading": "おたく",
+          "english": "house/home (respectful form)",
+          "burmese": "အိမ် (ရိုသေသုံးစကား)"
+        },
+        {
+          "id": "kanji_w04_d05_006",
+          "type": "kanji",
+          "kanji": "配達",
+          "reading": "はいたつ",
+          "english": "delivery",
+          "burmese": "ပို့ဆောင်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_007",
+          "type": "kanji",
+          "kanji": "心配",
+          "reading": "しんぱい",
+          "english": "anxiety/worry",
+          "burmese": "စိုးရိမ်ပူပန်မှု"
+        },
+        {
+          "id": "kanji_w04_d05_008",
+          "type": "kanji",
+          "kanji": "配送料",
+          "reading": "はいそうりょう",
+          "english": "a shipping charge",
+          "burmese": "ပို့ဆောင်ခ"
+        },
+        {
+          "id": "kanji_w04_d05_009",
+          "type": "kanji",
+          "kanji": "配る",
+          "reading": "くばる",
+          "english": "distribute",
+          "burmese": "ဖြန့်ဝေသည်"
+        },
+        {
+          "id": "kanji_w04_d05_010",
+          "type": "kanji",
+          "kanji": "希望",
+          "reading": "きぼう",
+          "english": "hope",
+          "burmese": "မျှော်လင့်ချက်"
+        },
+        {
+          "id": "kanji_w04_d05_011",
+          "type": "kanji",
+          "kanji": "失望",
+          "reading": "しつぼう",
+          "english": "despair",
+          "burmese": "စိတ်ပျက်ခြင်း၊ မျှော်လင့်ချက်ကုန်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_012",
+          "type": "kanji",
+          "kanji": "望む",
+          "reading": "のぞむ",
+          "english": "want, hope for",
+          "burmese": "လိုလားတောင့်တသည်"
+        },
+        {
+          "id": "kanji_w04_d05_013",
+          "type": "kanji",
+          "kanji": "入荷",
+          "reading": "にゅうか",
+          "english": "receipt (of goods)",
+          "burmese": "ကုန်ပစ္စည်းဝင်ရောက်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_014",
+          "type": "kanji",
+          "kanji": "荷物",
+          "reading": "にもつ",
+          "english": "luggage",
+          "burmese": "အထုပ်အပိုး၊ ခရီးဆောင်ပစ္စည်း"
+        },
+        {
+          "id": "kanji_w04_d05_015",
+          "type": "kanji",
+          "kanji": "出荷",
+          "reading": "しゅっか",
+          "english": "shipment",
+          "burmese": "ကုန်တင်ပို့ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_016",
+          "type": "kanji",
+          "kanji": "手荷物",
+          "reading": "てにもつ",
+          "english": "hand luggage",
+          "burmese": "လက်ဆွဲခရီးဆောင်ပစ္စည်း"
+        },
+        {
+          "id": "kanji_w04_d05_017",
+          "type": "kanji",
+          "kanji": "交換",
+          "reading": "こうかん",
+          "english": "exchange",
+          "burmese": "လဲလှယ်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_018",
+          "type": "kanji",
+          "kanji": "乗り換え",
+          "reading": "のりかえ",
+          "english": "changing trains",
+          "burmese": "ရထားပြောင်းစီးခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_019",
+          "type": "kanji",
+          "kanji": "代金引換",
+          "reading": "だいきんひきかえ",
+          "english": "cash on delivery",
+          "burmese": "ပစ္စည်းရောက်မှ ငွေပေးချေခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_020",
+          "type": "kanji",
+          "kanji": "代引き",
+          "reading": "だいびき",
+          "english": "cash on delivery",
+          "burmese": "ပစ္စည်းရောက်မှ ငွေပေးချေခြင်း"
+        },
+        {
+          "id": "kanji_w04_d05_021",
+          "type": "kanji",
+          "kanji": "金額",
+          "reading": "きんがく",
+          "english": "an amount/sum (of money)",
+          "burmese": "ငွေပမာဏ"
+        },
+        {
+          "id": "kanji_w04_d05_022",
+          "type": "kanji",
+          "kanji": "半額",
+          "reading": "はんがく",
+          "english": "half price",
+          "burmese": "စျေးနှုန်းတစ်ဝက်"
+        }
+      ]
+    }
+  ]
+}

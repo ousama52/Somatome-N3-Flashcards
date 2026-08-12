@@ -1,0 +1,206 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 3,
+  "day": 4,
+  "sections": [
+    {
+      "name": "レシピ",
+      "type": "kanji",
+      "page": 51,
+      "cards": [
+        {
+          "id": "kanji_w03_d04_001",
+          "type": "kanji",
+          "kanji": "材料",
+          "reading": "ざいりょう",
+          "english": "ingredients, materials",
+          "burmese": "ပါဝင်ပစ္စည်း၊ ကုန်ကြမ်း"
+        },
+        {
+          "id": "kanji_w03_d04_002",
+          "type": "kanji",
+          "kanji": "教材",
+          "reading": "きょうざい",
+          "english": "teaching material",
+          "burmese": "သင်ထောက်ကူပစ္စည်း"
+        },
+        {
+          "id": "kanji_w03_d04_003",
+          "type": "kanji",
+          "kanji": "卵",
+          "reading": "たまご",
+          "english": "an egg",
+          "burmese": "ကြက်ဥ"
+        },
+        {
+          "id": "kanji_w03_d04_004",
+          "type": "kanji",
+          "kanji": "卵焼き",
+          "reading": "たまごやき",
+          "english": "a Japanese omlet",
+          "burmese": "ဂျပန်ရိုးရာ ကြက်ဥလိပ်ကြော်"
+        },
+        {
+          "id": "kanji_w03_d04_005",
+          "type": "kanji",
+          "kanji": "牛乳",
+          "reading": "ぎゅうにゅう",
+          "english": "milk",
+          "burmese": "နွားနို့"
+        },
+        {
+          "id": "kanji_w03_d04_006",
+          "type": "kanji",
+          "kanji": "粉",
+          "reading": "こな",
+          "english": "powder, flour",
+          "burmese": "အမှုန့်၊ မုန့်ညက်"
+        },
+        {
+          "id": "kanji_w03_d04_007",
+          "type": "kanji",
+          "kanji": "小麦粉",
+          "reading": "こむぎこ",
+          "english": "wheat flour",
+          "burmese": "ဂျုံမှုန့်"
+        },
+        {
+          "id": "kanji_w03_d04_008",
+          "type": "kanji",
+          "kanji": "袋",
+          "reading": "ふくろ",
+          "english": "a bag",
+          "burmese": "အိတ်"
+        },
+        {
+          "id": "kanji_w03_d04_009",
+          "type": "kanji",
+          "kanji": "ごみ袋",
+          "reading": "ごみぶくろ",
+          "english": "a garbage bag",
+          "burmese": "အမှိုက်အိတ်"
+        },
+        {
+          "id": "kanji_w03_d04_010",
+          "type": "kanji",
+          "kanji": "○足袋",
+          "reading": "たび",
+          "english": "tabi (traditional Japanese socks worn with a kimono)",
+          "burmese": "တာဘီ (ကီမိုနိုနှင့်ဝတ်သော ဂျပန်ရိုးရာခြေအိတ်)"
+        },
+        {
+          "id": "kanji_w03_d04_011",
+          "type": "kanji",
+          "kanji": "紙袋",
+          "reading": "かみぶくろ",
+          "english": "a paper bag",
+          "burmese": "စက္ကူအိတ်"
+        },
+        {
+          "id": "kanji_w03_d04_012",
+          "type": "kanji",
+          "kanji": "手袋",
+          "reading": "てぶくろ",
+          "english": "gloves",
+          "burmese": "လက်အိတ်"
+        },
+        {
+          "id": "kanji_w03_d04_013",
+          "type": "kanji",
+          "kanji": "混雑",
+          "reading": "こんざつ",
+          "english": "congestion",
+          "burmese": "ကျပ်ညပ်စည်ကားခြင်း"
+        },
+        {
+          "id": "kanji_w03_d04_014",
+          "type": "kanji",
+          "kanji": "混ぜる",
+          "reading": "まぜる",
+          "english": "be mixed",
+          "burmese": "ရောမွှေသည်၊ ရောစပ်သည်"
+        },
+        {
+          "id": "kanji_w03_d04_015",
+          "type": "kanji",
+          "kanji": "焼く",
+          "reading": "やく",
+          "english": "roast, grill",
+          "burmese": "ကင်သည်၊ ဖုတ်သည်"
+        },
+        {
+          "id": "kanji_w03_d04_016",
+          "type": "kanji",
+          "kanji": "焼ける",
+          "reading": "やける",
+          "english": "be burnt/baked",
+          "burmese": "ကျက်သည်၊ ကျွမ်းသွားသည်"
+        },
+        {
+          "id": "kanji_w03_d04_017",
+          "type": "kanji",
+          "kanji": "表",
+          "reading": "ひょう",
+          "english": "a table (in written documents)",
+          "burmese": "ဇယား"
+        },
+        {
+          "id": "kanji_w03_d04_018",
+          "type": "kanji",
+          "kanji": "発表",
+          "reading": "はっぴょう",
+          "english": "an announcement",
+          "burmese": "ကြေညာချက်၊ တင်ပြခြင်း"
+        },
+        {
+          "id": "kanji_w03_d04_019",
+          "type": "kanji",
+          "kanji": "表",
+          "reading": "おもて",
+          "english": "a surface, face",
+          "burmese": "မျက်နှာစာ၊ အပြင်ဘက်"
+        },
+        {
+          "id": "kanji_w03_d04_020",
+          "type": "kanji",
+          "kanji": "表面",
+          "reading": "ひょうめん",
+          "english": "a surface",
+          "burmese": "မျက်နှာပြင်"
+        },
+        {
+          "id": "kanji_w03_d04_021",
+          "type": "kanji",
+          "kanji": "代表",
+          "reading": "だいひょう",
+          "english": "a representative",
+          "burmese": "ကိုယ်စားလှယ်"
+        },
+        {
+          "id": "kanji_w03_d04_022",
+          "type": "kanji",
+          "kanji": "表す",
+          "reading": "あらわす",
+          "english": "show, express",
+          "burmese": "ဖော်ပြသည်၊ ထုတ်ဖော်ပြသသည်"
+        },
+        {
+          "id": "kanji_w03_d04_023",
+          "type": "kanji",
+          "kanji": "裏",
+          "reading": "うら",
+          "english": "reverse, back",
+          "burmese": "ကျောဘက်၊ အနောက်ဘက်"
+        },
+        {
+          "id": "kanji_w03_d04_024",
+          "type": "kanji",
+          "kanji": "裏返す",
+          "reading": "うらがえす",
+          "english": "turnover",
+          "burmese": "ပြောင်းပြန်လှန်သည်"
+        }
+      ]
+    }
+  ]
+}

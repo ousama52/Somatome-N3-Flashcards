@@ -1,0 +1,27 @@
+{
+  "source": "MOCK Goi",
+  "week": 2,
+  "day": 1,
+  "sections": [
+    {
+      "name": "もっとおぼえましょう",
+      "type": "table",
+      "page": 5,
+      "cards": [
+        {
+          "id": "goi_w02_d01_001",
+          "kanji": "会議",
+          "reading": "かいぎ",
+          "book_english": "meeting",
+          "english": "meeting",
+          "burmese": "အစည်းအဝေး",
+          "part_of_speech": "noun",
+          "sentence": "",
+          "sentence_reading": "",
+          "sentence_english": "",
+          "sentence_burmese": ""
+        }
+      ]
+    }
+  ]
+}

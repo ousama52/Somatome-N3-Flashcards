@@ -1,0 +1,190 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 1,
+  "day": 4,
+  "sections": [
+    {
+      "name": "駅のホーム",
+      "type": "kanji",
+      "page": 17,
+      "cards": [
+        {
+          "id": "kanji_w01_d04_001",
+          "type": "kanji",
+          "kanji": "線",
+          "reading": "せん",
+          "english": "a line",
+          "burmese": "မျဉ်း၊ လိုင်း"
+        },
+        {
+          "id": "kanji_w01_d04_002",
+          "type": "kanji",
+          "kanji": "～番線",
+          "reading": "ばんせん",
+          "english": "line (platform) number ...",
+          "burmese": "ပလက်ဖောင်းအမှတ်..."
+        },
+        {
+          "id": "kanji_w01_d04_003",
+          "type": "kanji",
+          "kanji": "全面",
+          "reading": "ぜんめん",
+          "english": "whole",
+          "burmese": "မျက်နှာပြင်တစ်ခုလုံး၊ အလုံးစုံ"
+        },
+        {
+          "id": "kanji_w01_d04_004",
+          "type": "kanji",
+          "kanji": "○○方面",
+          "reading": "ほうめん",
+          "english": "... area",
+          "burmese": "...ဘက်ဒေသ၊ ...ဘက်သို့"
+        },
+        {
+          "id": "kanji_w01_d04_005",
+          "type": "kanji",
+          "kanji": "画面",
+          "reading": "がめん",
+          "english": "a screen",
+          "burmese": "ဖန်သားပြင် (စခရင်)"
+        },
+        {
+          "id": "kanji_w01_d04_006",
+          "type": "kanji",
+          "kanji": "普通(の)",
+          "reading": "ふつう",
+          "english": "ordinary",
+          "burmese": "သာမန်၊ ရိုးရိုး"
+        },
+        {
+          "id": "kanji_w01_d04_007",
+          "type": "kanji",
+          "kanji": "各駅",
+          "reading": "かくえき",
+          "english": "every station",
+          "burmese": "ဘူတာတိုင်း"
+        },
+        {
+          "id": "kanji_w01_d04_008",
+          "type": "kanji",
+          "kanji": "各自",
+          "reading": "かくじ",
+          "english": "respective / each person",
+          "burmese": "ကိုယ်စီ၊ တစ်ဦးချင်းစီ"
+        },
+        {
+          "id": "kanji_w01_d04_009",
+          "type": "kanji",
+          "kanji": "各国",
+          "reading": "かっこく",
+          "english": "each country",
+          "burmese": "နိုင်ငံအသီးသီး"
+        },
+        {
+          "id": "kanji_w01_d04_010",
+          "type": "kanji",
+          "kanji": "目次",
+          "reading": "もくじ",
+          "english": "contents",
+          "burmese": "မာတိကာ"
+        },
+        {
+          "id": "kanji_w01_d04_011",
+          "type": "kanji",
+          "kanji": "次",
+          "reading": "つぎ",
+          "english": "next",
+          "burmese": "နောက်တစ်ခု၊ လာမည့်"
+        },
+        {
+          "id": "kanji_w01_d04_012",
+          "type": "kanji",
+          "kanji": "次回",
+          "reading": "じかい",
+          "english": "the next time",
+          "burmese": "နောက်တစ်ကြိမ်"
+        },
+        {
+          "id": "kanji_w01_d04_013",
+          "type": "kanji",
+          "kanji": "快速",
+          "reading": "かいそく",
+          "english": "ordinary",
+          "burmese": "အမြန်ရထား"
+        },
+        {
+          "id": "kanji_w01_d04_014",
+          "type": "kanji",
+          "kanji": "高速道路",
+          "reading": "こうそくどうろ",
+          "english": "a highway",
+          "burmese": "အမြန်လမ်းမကြီး"
+        },
+        {
+          "id": "kanji_w01_d04_015",
+          "type": "kanji",
+          "kanji": "速い",
+          "reading": "はや",
+          "english": "fast",
+          "burmese": "မြန်သော"
+        },
+        {
+          "id": "kanji_w01_d04_016",
+          "type": "kanji",
+          "kanji": "速度",
+          "reading": "そくど",
+          "english": "speed",
+          "burmese": "အမြန်နှုန်း"
+        },
+        {
+          "id": "kanji_w01_d04_017",
+          "type": "kanji",
+          "kanji": "通過",
+          "reading": "つうか",
+          "english": "passage / transit",
+          "burmese": "(မရပ်ဘဲ) ဖြတ်သန်းခြင်း"
+        },
+        {
+          "id": "kanji_w01_d04_018",
+          "type": "kanji",
+          "kanji": "過ぎる",
+          "reading": "す",
+          "english": "pass",
+          "burmese": "ကျော်လွန်သည်"
+        },
+        {
+          "id": "kanji_w01_d04_019",
+          "type": "kanji",
+          "kanji": "過去",
+          "reading": "かこ",
+          "english": "past",
+          "burmese": "အတိတ်"
+        },
+        {
+          "id": "kanji_w01_d04_020",
+          "type": "kanji",
+          "kanji": "地下鉄",
+          "reading": "ちかてつ",
+          "english": "a subway",
+          "burmese": "မြေအောက်ရထား"
+        },
+        {
+          "id": "kanji_w01_d04_021",
+          "type": "kanji",
+          "kanji": "鉄",
+          "reading": "てつ",
+          "english": "steel",
+          "burmese": "သံ"
+        },
+        {
+          "id": "kanji_w01_d04_022",
+          "type": "kanji",
+          "kanji": "鉄道",
+          "reading": "てつどう",
+          "english": "a railway",
+          "burmese": "မီးရထားလမ်း"
+        }
+      ]
+    }
+  ]
+}

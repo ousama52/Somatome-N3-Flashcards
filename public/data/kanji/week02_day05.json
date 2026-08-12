@@ -1,0 +1,238 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 2,
+  "day": 5,
+  "sections": [
+    {
+      "name": "病院",
+      "type": "kanji",
+      "page": 35,
+      "cards": [
+        {
+          "id": "kanji_w02_d05_001",
+          "type": "kanji",
+          "kanji": "受信",
+          "reading": "じゅしん",
+          "english": "receive",
+          "burmese": "လက်ခံရရှိခြင်း (စာ/အချက်ပြ)"
+        },
+        {
+          "id": "kanji_w02_d05_002",
+          "type": "kanji",
+          "kanji": "受験",
+          "reading": "じゅけん",
+          "english": "an entrance examination",
+          "burmese": "ဝင်ခွင့်စာမေးပွဲဖြေဆိုခြင်း"
+        },
+        {
+          "id": "kanji_w02_d05_003",
+          "type": "kanji",
+          "kanji": "受ける",
+          "reading": "うける",
+          "english": "receive",
+          "burmese": "လက်ခံသည်၊ ခံယူသည်"
+        },
+        {
+          "id": "kanji_w02_d05_004",
+          "type": "kanji",
+          "kanji": "付ける",
+          "reading": "つける",
+          "english": "put on",
+          "burmese": "တပ်ဆင်သည်"
+        },
+        {
+          "id": "kanji_w02_d05_005",
+          "type": "kanji",
+          "kanji": "片付ける",
+          "reading": "かたづける",
+          "english": "tidy up",
+          "burmese": "ရှင်းလင်းသိမ်းဆည်းသည်"
+        },
+        {
+          "id": "kanji_w02_d05_006",
+          "type": "kanji",
+          "kanji": "受付",
+          "reading": "うけつけ",
+          "english": "a reception",
+          "burmese": "ဧည့်ကြိုဌာန"
+        },
+        {
+          "id": "kanji_w02_d05_007",
+          "type": "kanji",
+          "kanji": "付く",
+          "reading": "つく",
+          "english": "stick to",
+          "burmese": "ကပ်သည်၊ ပါသည်"
+        },
+        {
+          "id": "kanji_w02_d05_008",
+          "type": "kanji",
+          "kanji": "科学",
+          "reading": "かがく",
+          "english": "science",
+          "burmese": "သိပ္ပံပညာ"
+        },
+        {
+          "id": "kanji_w02_d05_009",
+          "type": "kanji",
+          "kanji": "外科",
+          "reading": "げか",
+          "english": "surgery department",
+          "burmese": "ခွဲစိတ်ဌာန"
+        },
+        {
+          "id": "kanji_w02_d05_010",
+          "type": "kanji",
+          "kanji": "内科",
+          "reading": "ないか",
+          "english": "internal medicine",
+          "burmese": "အထွေထွေဆေးကုသဌာန"
+        },
+        {
+          "id": "kanji_w02_d05_011",
+          "type": "kanji",
+          "kanji": "教科書",
+          "reading": "きょうかしょ",
+          "english": "a textbook",
+          "burmese": "ပြဋ္ဌာန်းစာအုပ်"
+        },
+        {
+          "id": "kanji_w02_d05_012",
+          "type": "kanji",
+          "kanji": "耳鼻科",
+          "reading": "じびか",
+          "english": "ears and nose department",
+          "burmese": "နားနှာခေါင်းအထူးကုဌာန"
+        },
+        {
+          "id": "kanji_w02_d05_013",
+          "type": "kanji",
+          "kanji": "鼻",
+          "reading": "はな",
+          "english": "a nose",
+          "burmese": "နှာခေါင်း"
+        },
+        {
+          "id": "kanji_w02_d05_014",
+          "type": "kanji",
+          "kanji": "婦人",
+          "reading": "ふじん",
+          "english": "a woman",
+          "burmese": "အမျိုးသမီး"
+        },
+        {
+          "id": "kanji_w02_d05_015",
+          "type": "kanji",
+          "kanji": "産婦人科",
+          "reading": "さんふじんか",
+          "english": "obstetrics and gynecology department",
+          "burmese": "သားဖွားမီးယပ်ဌာန"
+        },
+        {
+          "id": "kanji_w02_d05_016",
+          "type": "kanji",
+          "kanji": "主婦",
+          "reading": "しゅふ",
+          "english": "a housewife",
+          "burmese": "အိမ်ရှင်မ"
+        },
+        {
+          "id": "kanji_w02_d05_017",
+          "type": "kanji",
+          "kanji": "形式",
+          "reading": "けいしき",
+          "english": "form / type",
+          "burmese": "ပုံစံ"
+        },
+        {
+          "id": "kanji_w02_d05_018",
+          "type": "kanji",
+          "kanji": "図形",
+          "reading": "ずけい",
+          "english": "a diagram",
+          "burmese": "ရုပ်ပုံ၊ ပုံသဏ္ဌာန်ပုံ"
+        },
+        {
+          "id": "kanji_w02_d05_019",
+          "type": "kanji",
+          "kanji": "整形外科",
+          "reading": "せいけいげか",
+          "english": "orthopedics department",
+          "burmese": "အရိုးအထူးကုဌာန"
+        },
+        {
+          "id": "kanji_w02_d05_020",
+          "type": "kanji",
+          "kanji": "人形",
+          "reading": "にんぎょう",
+          "english": "a doll / puppet",
+          "burmese": "အရုပ်"
+        },
+        {
+          "id": "kanji_w02_d05_021",
+          "type": "kanji",
+          "kanji": "形",
+          "reading": "かたち",
+          "english": "shape/form",
+          "burmese": "ပုံသဏ္ဌာန်"
+        },
+        {
+          "id": "kanji_w02_d05_022",
+          "type": "kanji",
+          "kanji": "骨折",
+          "reading": "こっせつ",
+          "english": "a bone fracture",
+          "burmese": "အရိုးကျိုးခြင်း"
+        },
+        {
+          "id": "kanji_w02_d05_023",
+          "type": "kanji",
+          "kanji": "骨",
+          "reading": "ほね",
+          "english": "a bone",
+          "burmese": "အရိုး"
+        },
+        {
+          "id": "kanji_w02_d05_024",
+          "type": "kanji",
+          "kanji": "右折",
+          "reading": "うせつ",
+          "english": "a right turn",
+          "burmese": "ညာဘက်ကွေ့ခြင်း"
+        },
+        {
+          "id": "kanji_w02_d05_025",
+          "type": "kanji",
+          "kanji": "左折",
+          "reading": "させつ",
+          "english": "a left turn",
+          "burmese": "ဘယ်ဘက်ကွေ့ခြင်း"
+        },
+        {
+          "id": "kanji_w02_d05_026",
+          "type": "kanji",
+          "kanji": "折る",
+          "reading": "おる",
+          "english": "break / fold (something)",
+          "burmese": "ချိုးသည်၊ ခေါက်သည်"
+        },
+        {
+          "id": "kanji_w02_d05_027",
+          "type": "kanji",
+          "kanji": "折り紙",
+          "reading": "おりがみ",
+          "english": "Japanese art of folding paper",
+          "burmese": "စက္ကူခေါက်အနုပညာ (အိုရိဂါမိ)"
+        },
+        {
+          "id": "kanji_w02_d05_028",
+          "type": "kanji",
+          "kanji": "折れる",
+          "reading": "おれる",
+          "english": "break",
+          "burmese": "ကျိုးသည်"
+        }
+      ]
+    }
+  ]
+}

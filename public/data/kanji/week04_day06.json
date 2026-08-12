@@ -1,0 +1,174 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 4,
+  "day": 6,
+  "sections": [
+    {
+      "name": "不在通知",
+      "type": "kanji",
+      "page": 71,
+      "cards": [
+        {
+          "id": "kanji_w04_d06_001",
+          "type": "kanji",
+          "kanji": "不在",
+          "reading": "ふざい",
+          "english": "absence",
+          "burmese": "မရှိခြင်း (အိမ်၌မရှိ)"
+        },
+        {
+          "id": "kanji_w04_d06_002",
+          "type": "kanji",
+          "kanji": "現在",
+          "reading": "げんざい",
+          "english": "present (time)",
+          "burmese": "လက်ရှိအချိန်"
+        },
+        {
+          "id": "kanji_w04_d06_003",
+          "type": "kanji",
+          "kanji": "取る",
+          "reading": "とる",
+          "english": "take",
+          "burmese": "ယူသည်"
+        },
+        {
+          "id": "kanji_w04_d06_004",
+          "type": "kanji",
+          "kanji": "受け取る",
+          "reading": "うけとる",
+          "english": "receive, take",
+          "burmese": "လက်ခံရရှိသည်"
+        },
+        {
+          "id": "kanji_w04_d06_005",
+          "type": "kanji",
+          "kanji": "受取人",
+          "reading": "うけとりにん",
+          "english": "a recipient",
+          "burmese": "လက်ခံသူ"
+        },
+        {
+          "id": "kanji_w04_d06_006",
+          "type": "kanji",
+          "kanji": "預金",
+          "reading": "よきん",
+          "english": "a money deposit",
+          "burmese": "ဘဏ်အပ်ငွေ"
+        },
+        {
+          "id": "kanji_w04_d06_007",
+          "type": "kanji",
+          "kanji": "預ける",
+          "reading": "あずける",
+          "english": "entrust",
+          "burmese": "အပ်နှံသည်"
+        },
+        {
+          "id": "kanji_w04_d06_008",
+          "type": "kanji",
+          "kanji": "衣類",
+          "reading": "いるい",
+          "english": "clothing",
+          "burmese": "အဝတ်အထည်"
+        },
+        {
+          "id": "kanji_w04_d06_009",
+          "type": "kanji",
+          "kanji": "衣服",
+          "reading": "いふく",
+          "english": "clothes",
+          "burmese": "အဝတ်အစား"
+        },
+        {
+          "id": "kanji_w04_d06_010",
+          "type": "kanji",
+          "kanji": "参加",
+          "reading": "さんか",
+          "english": "participate",
+          "burmese": "ပါဝင်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d06_011",
+          "type": "kanji",
+          "kanji": "参る",
+          "reading": "まいる",
+          "english": "go / come (humble form)",
+          "burmese": "သွားသည်/လာသည် (နှိမ့်ချသုံးစကား)"
+        },
+        {
+          "id": "kanji_w04_d06_012",
+          "type": "kanji",
+          "kanji": "参考書",
+          "reading": "さんこうしょ",
+          "english": "a reference book",
+          "burmese": "ကိုးကားစာအုပ်"
+        },
+        {
+          "id": "kanji_w04_d06_013",
+          "type": "kanji",
+          "kanji": "上達",
+          "reading": "じょうたつ",
+          "english": "make progress",
+          "burmese": "ကျွမ်းကျင်တိုးတက်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d06_014",
+          "type": "kanji",
+          "kanji": "友達",
+          "reading": "ともだち",
+          "english": "a friend",
+          "burmese": "သူငယ်ချင်း"
+        },
+        {
+          "id": "kanji_w04_d06_015",
+          "type": "kanji",
+          "kanji": "速達",
+          "reading": "そくたつ",
+          "english": "a special delivery",
+          "burmese": "အမြန်ချောပို့"
+        },
+        {
+          "id": "kanji_w04_d06_016",
+          "type": "kanji",
+          "kanji": "通勤",
+          "reading": "つうきん",
+          "english": "commuting to work",
+          "burmese": "အလုပ်အသွားအပြန်သွားလာခြင်း"
+        },
+        {
+          "id": "kanji_w04_d06_017",
+          "type": "kanji",
+          "kanji": "勤める",
+          "reading": "つとめる",
+          "english": "work / be employed",
+          "burmese": "အလုပ်လုပ်ကိုင်သည်၊ ဝန်ထမ်းလုပ်သည်"
+        },
+        {
+          "id": "kanji_w04_d06_018",
+          "type": "kanji",
+          "kanji": "携帯(電話)",
+          "reading": "けいたい(でんわ)",
+          "english": "a cell phone / mobile phone",
+          "burmese": "လက်ကိုင်ဖုန်း"
+        },
+        {
+          "id": "kanji_w04_d06_019",
+          "type": "kanji",
+          "kanji": "帯",
+          "reading": "おび",
+          "english": "a belt/sash",
+          "burmese": "ခါးစည်းပတ်"
+        },
+        {
+          "id": "kanji_w04_d06_020",
+          "type": "kanji",
+          "kanji": "時間帯",
+          "reading": "じかんたい",
+          "english": "a time zone, a time slot",
+          "burmese": "အချိန်ပိုင်း"
+        }
+      ]
+    }
+  ]
+}

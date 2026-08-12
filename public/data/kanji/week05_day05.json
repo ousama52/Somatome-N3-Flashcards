@@ -1,0 +1,190 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 5,
+  "day": 5,
+  "sections": [
+    {
+      "name": "問診票―歯科で",
+      "type": "kanji",
+      "page": 85,
+      "cards": [
+        {
+          "id": "kanji_w05_d05_001",
+          "type": "kanji",
+          "kanji": "頭痛",
+          "reading": "ずつう",
+          "english": "a headache",
+          "burmese": "ခေါင်းကိုက်ခြင်း"
+        },
+        {
+          "id": "kanji_w05_d05_002",
+          "type": "kanji",
+          "kanji": "痛い",
+          "reading": "いたい",
+          "english": "sore, painful",
+          "burmese": "နာကျင်သော"
+        },
+        {
+          "id": "kanji_w05_d05_003",
+          "type": "kanji",
+          "kanji": "腹痛",
+          "reading": "ふくつう",
+          "english": "stomach ache",
+          "burmese": "ဗိုက်နာခြင်း"
+        },
+        {
+          "id": "kanji_w05_d05_004",
+          "type": "kanji",
+          "kanji": "熱",
+          "reading": "ねつ",
+          "english": "heat, fever",
+          "burmese": "အပူ၊ အဖျား"
+        },
+        {
+          "id": "kanji_w05_d05_005",
+          "type": "kanji",
+          "kanji": "熱い",
+          "reading": "あつい",
+          "english": "hot",
+          "burmese": "ပူသော"
+        },
+        {
+          "id": "kanji_w05_d05_006",
+          "type": "kanji",
+          "kanji": "熱心(な)",
+          "reading": "ねっしん",
+          "english": "enthusiasm, zeal",
+          "burmese": "စိတ်အားထက်သန်သော"
+        },
+        {
+          "id": "kanji_w05_d05_007",
+          "type": "kanji",
+          "kanji": "虫",
+          "reading": "むし",
+          "english": "an insect",
+          "burmese": "ပိုးကောင်"
+        },
+        {
+          "id": "kanji_w05_d05_008",
+          "type": "kanji",
+          "kanji": "歯科",
+          "reading": "しか",
+          "english": "dentistry",
+          "burmese": "သွားဘက်ဆိုင်ရာ (သွားကုဌာန)"
+        },
+        {
+          "id": "kanji_w05_d05_009",
+          "type": "kanji",
+          "kanji": "歯医者",
+          "reading": "はいしゃ",
+          "english": "a dentist",
+          "burmese": "သွားဆရာဝန်"
+        },
+        {
+          "id": "kanji_w05_d05_010",
+          "type": "kanji",
+          "kanji": "歯",
+          "reading": "は",
+          "english": "teeth",
+          "burmese": "သွား"
+        },
+        {
+          "id": "kanji_w05_d05_011",
+          "type": "kanji",
+          "kanji": "虫歯",
+          "reading": "むしば",
+          "english": "a decayed tooth",
+          "burmese": "သွားပိုးစားခြင်း (ပိုးစားသွား)"
+        },
+        {
+          "id": "kanji_w05_d05_012",
+          "type": "kanji",
+          "kanji": "政治",
+          "reading": "せいじ",
+          "english": "politics, government",
+          "burmese": "နိုင်ငံရေး"
+        },
+        {
+          "id": "kanji_w05_d05_013",
+          "type": "kanji",
+          "kanji": "治る",
+          "reading": "なおる",
+          "english": "heal",
+          "burmese": "ရောဂါပျောက်ကင်းသည်"
+        },
+        {
+          "id": "kanji_w05_d05_014",
+          "type": "kanji",
+          "kanji": "治療",
+          "reading": "ちりょう",
+          "english": "a treatment",
+          "burmese": "ကုသမှု"
+        },
+        {
+          "id": "kanji_w05_d05_015",
+          "type": "kanji",
+          "kanji": "治す",
+          "reading": "なおす",
+          "english": "cure",
+          "burmese": "ကုသသည်"
+        },
+        {
+          "id": "kanji_w05_d05_016",
+          "type": "kanji",
+          "kanji": "汚い",
+          "reading": "きたない",
+          "english": "dirty",
+          "burmese": "ညစ်ပတ်သော"
+        },
+        {
+          "id": "kanji_w05_d05_017",
+          "type": "kanji",
+          "kanji": "汚れる",
+          "reading": "よごれる",
+          "english": "become dirty",
+          "burmese": "ညစ်ပတ်သွားသည်"
+        },
+        {
+          "id": "kanji_w05_d05_018",
+          "type": "kanji",
+          "kanji": "並ぶ",
+          "reading": "ならぶ",
+          "english": "stand in a line",
+          "burmese": "တန်းစီသည်"
+        },
+        {
+          "id": "kanji_w05_d05_019",
+          "type": "kanji",
+          "kanji": "歯並び",
+          "reading": "はならび",
+          "english": "the alignment of your teeth",
+          "burmese": "သွားစီပုံ (သွားညီညာမှု)"
+        },
+        {
+          "id": "kanji_w05_d05_020",
+          "type": "kanji",
+          "kanji": "並べる",
+          "reading": "ならべる",
+          "english": "line up, set up",
+          "burmese": "စီတန်းချထားသည်"
+        },
+        {
+          "id": "kanji_w05_d05_021",
+          "type": "kanji",
+          "kanji": "他の",
+          "reading": "たの",
+          "english": "other",
+          "burmese": "အခြားသော"
+        },
+        {
+          "id": "kanji_w05_d05_022",
+          "type": "kanji",
+          "kanji": "その他",
+          "reading": "そのた",
+          "english": "other",
+          "burmese": "အခြားအရာများ၊ ထိုမှတစ်ပါး"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 5,
+  "day": 2,
+  "sections": [
+    {
+      "name": "アンケート",
+      "type": "kanji",
+      "page": 79,
+      "cards": [
+        {
+          "id": "kanji_w05_d02_001",
+          "type": "kanji",
+          "kanji": "調子",
+          "reading": "ちょうし",
+          "english": "condition",
+          "burmese": "အခြေအနေ"
+        },
+        {
+          "id": "kanji_w05_d02_002",
+          "type": "kanji",
+          "kanji": "調べる",
+          "reading": "しらべる",
+          "english": "look up something, investigate",
+          "burmese": "စုံစမ်းစစ်ဆေးသည်၊ ရှာဖွေကြည့်သည်"
+        },
+        {
+          "id": "kanji_w05_d02_003",
+          "type": "kanji",
+          "kanji": "強調",
+          "reading": "きょうちょう",
+          "english": "emphasis, stress",
+          "burmese": "အလေးပေးဖော်ပြခြင်း"
+        },
+        {
+          "id": "kanji_w05_d02_004",
+          "type": "kanji",
+          "kanji": "調査",
+          "reading": "ちょうさ",
+          "english": "an investigation/inquiry",
+          "burmese": "စုံစမ်းစစ်ဆေးမှု၊ စစ်တမ်း"
+        },
+        {
+          "id": "kanji_w05_d02_005",
+          "type": "kanji",
+          "kanji": "移動",
+          "reading": "いどう",
+          "english": "move / transfer",
+          "burmese": "ရွှေ့ပြောင်းခြင်း"
+        },
+        {
+          "id": "kanji_w05_d02_006",
+          "type": "kanji",
+          "kanji": "移る",
+          "reading": "うつる",
+          "english": "move / shift",
+          "burmese": "ရွှေ့ပြောင်းသည်"
+        },
+        {
+          "id": "kanji_w05_d02_007",
+          "type": "kanji",
+          "kanji": "移す",
+          "reading": "うつす",
+          "english": "move / shift (something)",
+          "burmese": "(တစ်ခုခုကို) ရွှေ့ပြောင်းသည်"
+        },
+        {
+          "id": "kanji_w05_d02_008",
+          "type": "kanji",
+          "kanji": "困難(な)",
+          "reading": "こんなん",
+          "english": "difficulty",
+          "burmese": "အခက်အခဲ၊ ခက်ခဲသော"
+        },
+        {
+          "id": "kanji_w05_d02_009",
+          "type": "kanji",
+          "kanji": "難しい",
+          "reading": "むずかしい",
+          "english": "difficult",
+          "burmese": "ခက်ခဲသော"
+        },
+        {
+          "id": "kanji_w05_d02_010",
+          "type": "kanji",
+          "kanji": "難問",
+          "reading": "なんもん",
+          "english": "a difficult problem",
+          "burmese": "ခက်ခဲသောမေးခွန်း၊ ပြဿနာ"
+        },
+        {
+          "id": "kanji_w05_d02_011",
+          "type": "kanji",
+          "kanji": "簡単(な)",
+          "reading": "かんたん",
+          "english": "easy",
+          "burmese": "လွယ်ကူသော"
+        },
+        {
+          "id": "kanji_w05_d02_012",
+          "type": "kanji",
+          "kanji": "単語",
+          "reading": "たんご",
+          "english": "vocabulary",
+          "burmese": "ဝေါဟာရ၊ စကားလုံး"
+        },
+        {
+          "id": "kanji_w05_d02_013",
+          "type": "kanji",
+          "kanji": "単位",
+          "reading": "たんい",
+          "english": "a unit, credit",
+          "burmese": "ယူနစ်၊ (ကျောင်း)ခရက်ဒစ်"
+        },
+        {
+          "id": "kanji_w05_d02_014",
+          "type": "kanji",
+          "kanji": "感じる",
+          "reading": "かんじる",
+          "english": "feel",
+          "burmese": "ခံစားရသည်"
+        },
+        {
+          "id": "kanji_w05_d02_015",
+          "type": "kanji",
+          "kanji": "感動",
+          "reading": "かんどう",
+          "english": "inspiration",
+          "burmese": "စိတ်လှုပ်ရှားခံစားရခြင်း"
+        },
+        {
+          "id": "kanji_w05_d02_016",
+          "type": "kanji",
+          "kanji": "感想",
+          "reading": "かんそう",
+          "english": "impressions, thoughts",
+          "burmese": "ခံစားချက်၊ ထင်မြင်ချက်"
+        },
+        {
+          "id": "kanji_w05_d02_017",
+          "type": "kanji",
+          "kanji": "予想",
+          "reading": "よそう",
+          "english": "anticipation, forecast",
+          "burmese": "ခန့်မှန်းချက်"
+        }
+      ]
+    }
+  ]
+}

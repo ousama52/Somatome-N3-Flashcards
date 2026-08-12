@@ -1,0 +1,19 @@
+# Netlify configuration for a static single-page flashcard app.
+# There is no build step: the site is plain HTML/CSS/JS + JSON data.
+# The deployable site lives in ./public (see project structure in README).
+
+[build]
+  publish = "public"
+  command = ""
+
+# Ensure JSON is served as UTF-8 JSON.
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

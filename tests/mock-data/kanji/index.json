@@ -1,0 +1,10 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "days": [
+        { "day": 1, "file": "week01_day01.json", "cards": 2 }
+      ]
+    }
+  ]
+}

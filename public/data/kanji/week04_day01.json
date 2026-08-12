@@ -1,0 +1,174 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 4,
+  "day": 1,
+  "sections": [
+    {
+      "name": "日用品",
+      "type": "kanji",
+      "page": 61,
+      "cards": [
+        {
+          "id": "kanji_w04_d01_001",
+          "type": "kanji",
+          "kanji": "砂糖",
+          "reading": "さとう",
+          "english": "sugar",
+          "burmese": "သကြား"
+        },
+        {
+          "id": "kanji_w04_d01_002",
+          "type": "kanji",
+          "kanji": "砂",
+          "reading": "すな",
+          "english": "sand",
+          "burmese": "သဲ"
+        },
+        {
+          "id": "kanji_w04_d01_003",
+          "type": "kanji",
+          "kanji": "食塩",
+          "reading": "しょくえん",
+          "english": "table salt",
+          "burmese": "စားသုံးဆား"
+        },
+        {
+          "id": "kanji_w04_d01_004",
+          "type": "kanji",
+          "kanji": "塩",
+          "reading": "しお",
+          "english": "salt",
+          "burmese": "ဆား"
+        },
+        {
+          "id": "kanji_w04_d01_005",
+          "type": "kanji",
+          "kanji": "しょう油",
+          "reading": "しょうゆ",
+          "english": "soy sauce",
+          "burmese": "ပဲငံပြာရည်"
+        },
+        {
+          "id": "kanji_w04_d01_006",
+          "type": "kanji",
+          "kanji": "灯油",
+          "reading": "とうゆ",
+          "english": "kerosene",
+          "burmese": "ရေနံဆီ"
+        },
+        {
+          "id": "kanji_w04_d01_007",
+          "type": "kanji",
+          "kanji": "石油",
+          "reading": "せきゆ",
+          "english": "oil (petroleum)",
+          "burmese": "ရေနံ"
+        },
+        {
+          "id": "kanji_w04_d01_008",
+          "type": "kanji",
+          "kanji": "油",
+          "reading": "あぶら",
+          "english": "oil",
+          "burmese": "ဆီ"
+        },
+        {
+          "id": "kanji_w04_d01_009",
+          "type": "kanji",
+          "kanji": "緑茶",
+          "reading": "りょくちゃ",
+          "english": "green tea",
+          "burmese": "လက်ဖက်ရည်စိမ်း"
+        },
+        {
+          "id": "kanji_w04_d01_010",
+          "type": "kanji",
+          "kanji": "緑(色)",
+          "reading": "みどりいろ",
+          "english": "green",
+          "burmese": "အစိမ်းရောင်"
+        },
+        {
+          "id": "kanji_w04_d01_011",
+          "type": "kanji",
+          "kanji": "紅茶",
+          "reading": "こうちゃ",
+          "english": "tea",
+          "burmese": "လက်ဖက်ရည်"
+        },
+        {
+          "id": "kanji_w04_d01_012",
+          "type": "kanji",
+          "kanji": "口紅",
+          "reading": "くちべに",
+          "english": "lipstick",
+          "burmese": "နှုတ်ခမ်းနီ"
+        },
+        {
+          "id": "kanji_w04_d01_013",
+          "type": "kanji",
+          "kanji": "～冊",
+          "reading": "さつ",
+          "english": "counter for books",
+          "burmese": "စာအုပ်ရေတွက်သည့်ယူနစ် (~အုပ်)"
+        },
+        {
+          "id": "kanji_w04_d01_014",
+          "type": "kanji",
+          "kanji": "冊数",
+          "reading": "さっすう",
+          "english": "the number of copies",
+          "burmese": "စာအုပ်အရေအတွက်"
+        },
+        {
+          "id": "kanji_w04_d01_015",
+          "type": "kanji",
+          "kanji": "～個",
+          "reading": "こ",
+          "english": "counter of general objects",
+          "burmese": "ပစ္စည်းရေတွက်သည့်ယူနစ် (~ခု)"
+        },
+        {
+          "id": "kanji_w04_d01_016",
+          "type": "kanji",
+          "kanji": "個人",
+          "reading": "こじん",
+          "english": "individual (person)",
+          "burmese": "တစ်ဦးချင်းပုဂ္ဂိုလ်"
+        },
+        {
+          "id": "kanji_w04_d01_017",
+          "type": "kanji",
+          "kanji": "個数",
+          "reading": "こすう",
+          "english": "the number of items",
+          "burmese": "ပစ္စည်းအရေအတွက်"
+        },
+        {
+          "id": "kanji_w04_d01_018",
+          "type": "kanji",
+          "kanji": "団体",
+          "reading": "だんたい",
+          "english": "a group",
+          "burmese": "အဖွဲ့၊ အုပ်စု"
+        },
+        {
+          "id": "kanji_w04_d01_019",
+          "type": "kanji",
+          "kanji": "～枚",
+          "reading": "まい",
+          "english": "counter for flat objects",
+          "burmese": "အပြားရေတွက်သည့်ယူနစ် (~ချပ်)"
+        },
+        {
+          "id": "kanji_w04_d01_020",
+          "type": "kanji",
+          "kanji": "枚数",
+          "reading": "まいすう",
+          "english": "the number of sheets/copies",
+          "burmese": "အချပ်အရေအတွက်"
+        }
+      ]
+    }
+  ]
+}

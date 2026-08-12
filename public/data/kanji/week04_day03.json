@@ -1,0 +1,182 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 4,
+  "day": 3,
+  "sections": [
+    {
+      "name": "通信販売",
+      "type": "kanji",
+      "page": 65,
+      "cards": [
+        {
+          "id": "kanji_w04_d03_001",
+          "type": "kanji",
+          "kanji": "米国",
+          "reading": "べいこく",
+          "english": "the United States of America",
+          "burmese": "အမေရိကန်ပြည်ထောင်စု"
+        },
+        {
+          "id": "kanji_w04_d03_002",
+          "type": "kanji",
+          "kanji": "米",
+          "reading": "こめ",
+          "english": "rice",
+          "burmese": "ဆန်"
+        },
+        {
+          "id": "kanji_w04_d03_003",
+          "type": "kanji",
+          "kanji": "高級",
+          "reading": "こうきゅう",
+          "english": "high class/grade",
+          "burmese": "အဆင့်မြင့်၊ ဇိမ်ခံ"
+        },
+        {
+          "id": "kanji_w04_d03_004",
+          "type": "kanji",
+          "kanji": "上級",
+          "reading": "じょうきゅう",
+          "english": "advanced level",
+          "burmese": "အဆင့်မြင့်တန်း"
+        },
+        {
+          "id": "kanji_w04_d03_005",
+          "type": "kanji",
+          "kanji": "中級",
+          "reading": "ちゅうきゅう",
+          "english": "intermediate level",
+          "burmese": "အလယ်အလတ်အဆင့်"
+        },
+        {
+          "id": "kanji_w04_d03_006",
+          "type": "kanji",
+          "kanji": "残業",
+          "reading": "ざんぎょう",
+          "english": "overtime work",
+          "burmese": "အချိန်ပိုအလုပ်လုပ်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d03_007",
+          "type": "kanji",
+          "kanji": "残る",
+          "reading": "のこる",
+          "english": "remain",
+          "burmese": "ကျန်ရှိသည်"
+        },
+        {
+          "id": "kanji_w04_d03_008",
+          "type": "kanji",
+          "kanji": "残り",
+          "reading": "のこり",
+          "english": "the remainder",
+          "burmese": "အကျန်၊ အကြွင်း"
+        },
+        {
+          "id": "kanji_w04_d03_009",
+          "type": "kanji",
+          "kanji": "残す",
+          "reading": "のこす",
+          "english": "leave, leave behind",
+          "burmese": "ချန်ထားသည်"
+        },
+        {
+          "id": "kanji_w04_d03_010",
+          "type": "kanji",
+          "kanji": "大型",
+          "reading": "おおがた",
+          "english": "large, jumbo",
+          "burmese": "အကြီးစား"
+        },
+        {
+          "id": "kanji_w04_d03_011",
+          "type": "kanji",
+          "kanji": "新型",
+          "reading": "しんがた",
+          "english": "new-model",
+          "burmese": "ပုံစံသစ်၊ မော်ဒယ်သစ်"
+        },
+        {
+          "id": "kanji_w04_d03_012",
+          "type": "kanji",
+          "kanji": "小型",
+          "reading": "こがた",
+          "english": "small-sized",
+          "burmese": "အသေးစား"
+        },
+        {
+          "id": "kanji_w04_d03_013",
+          "type": "kanji",
+          "kanji": "消費税",
+          "reading": "しょうひぜい",
+          "english": "consumption tax",
+          "burmese": "စားသုံးမှုအခွန်"
+        },
+        {
+          "id": "kanji_w04_d03_014",
+          "type": "kanji",
+          "kanji": "税金",
+          "reading": "ぜいきん",
+          "english": "a tax",
+          "burmese": "အခွန်"
+        },
+        {
+          "id": "kanji_w04_d03_015",
+          "type": "kanji",
+          "kanji": "込む",
+          "reading": "こむ",
+          "english": "congest/crowd",
+          "burmese": "လူစည်ကားသည်၊ ကျပ်ညပ်သည်"
+        },
+        {
+          "id": "kanji_w04_d03_016",
+          "type": "kanji",
+          "kanji": "振り込む",
+          "reading": "ふりこむ",
+          "english": "transfer money to a person's account",
+          "burmese": "ဘဏ်စာရင်းသို့ ငွေလွှဲသည်"
+        },
+        {
+          "id": "kanji_w04_d03_017",
+          "type": "kanji",
+          "kanji": "税込",
+          "reading": "ぜいこみ",
+          "english": "taxe included",
+          "burmese": "အခွန်အပါအဝင်"
+        },
+        {
+          "id": "kanji_w04_d03_018",
+          "type": "kanji",
+          "kanji": "価格",
+          "reading": "かかく",
+          "english": "a price",
+          "burmese": "စျေးနှုန်း"
+        },
+        {
+          "id": "kanji_w04_d03_019",
+          "type": "kanji",
+          "kanji": "定価",
+          "reading": "ていか",
+          "english": "a fixed price",
+          "burmese": "သတ်မှတ်စျေးနှုန်း"
+        },
+        {
+          "id": "kanji_w04_d03_020",
+          "type": "kanji",
+          "kanji": "合格",
+          "reading": "ごうかく",
+          "english": "pass an exam",
+          "burmese": "စာမေးပွဲအောင်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d03_021",
+          "type": "kanji",
+          "kanji": "格安",
+          "reading": "かくやす",
+          "english": "a bargain",
+          "burmese": "စျေးအထူးသက်သာသော"
+        }
+      ]
+    }
+  ]
+}

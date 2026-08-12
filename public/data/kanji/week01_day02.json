@@ -1,0 +1,190 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 1,
+  "day": 2,
+  "sections": [
+    {
+      "name": "横断歩道",
+      "type": "kanji",
+      "page": 13,
+      "cards": [
+        {
+          "id": "kanji_w01_d02_001",
+          "type": "kanji",
+          "kanji": "横断",
+          "reading": "おうだん",
+          "english": "a crossing",
+          "burmese": "ဖြတ်ကူးခြင်း"
+        },
+        {
+          "id": "kanji_w01_d02_002",
+          "type": "kanji",
+          "kanji": "横断歩道",
+          "reading": "おうだんほどう",
+          "english": "a pedestrian crossing",
+          "burmese": "လူကူးမျဉ်းကျား"
+        },
+        {
+          "id": "kanji_w01_d02_003",
+          "type": "kanji",
+          "kanji": "横",
+          "reading": "よこ",
+          "english": "side",
+          "burmese": "ဘေး၊ အနား"
+        },
+        {
+          "id": "kanji_w01_d02_004",
+          "type": "kanji",
+          "kanji": "押す",
+          "reading": "おす",
+          "english": "push",
+          "burmese": "တွန်းသည်၊ နှိပ်သည်"
+        },
+        {
+          "id": "kanji_w01_d02_005",
+          "type": "kanji",
+          "kanji": "押さえる",
+          "reading": "おさえる",
+          "english": "hold down",
+          "burmese": "ဖိထားသည်"
+        },
+        {
+          "id": "kanji_w01_d02_006",
+          "type": "kanji",
+          "kanji": "押し入れ",
+          "reading": "おしいれ",
+          "english": "a closet",
+          "burmese": "နံရံကပ်ဗီရို (ဂျပန်စတိုင် အဝတ်သိမ်းခန်း)"
+        },
+        {
+          "id": "kanji_w01_d02_007",
+          "type": "kanji",
+          "kanji": "押しボタン式",
+          "reading": "おしボタンしき",
+          "english": "a push-button ...",
+          "burmese": "ခလုတ်နှိပ်စနစ်"
+        },
+        {
+          "id": "kanji_w01_d02_008",
+          "type": "kanji",
+          "kanji": "入学式",
+          "reading": "にゅうがくしき",
+          "english": "a ceremony to begin the school term",
+          "burmese": "ကျောင်းဝင်အခမ်းအနား"
+        },
+        {
+          "id": "kanji_w01_d02_009",
+          "type": "kanji",
+          "kanji": "数式",
+          "reading": "すうしき",
+          "english": "a numerical formula",
+          "burmese": "သင်္ချာပုံသေနည်း"
+        },
+        {
+          "id": "kanji_w01_d02_010",
+          "type": "kanji",
+          "kanji": "送信",
+          "reading": "そうしん",
+          "english": "transmit",
+          "burmese": "(စာ) ပေးပို့ခြင်း"
+        },
+        {
+          "id": "kanji_w01_d02_011",
+          "type": "kanji",
+          "kanji": "信じる",
+          "reading": "しんじる",
+          "english": "believe",
+          "burmese": "ယုံကြည်သည်"
+        },
+        {
+          "id": "kanji_w01_d02_012",
+          "type": "kanji",
+          "kanji": "自信",
+          "reading": "じしん",
+          "english": "confidence",
+          "burmese": "မိမိကိုယ်ကို ယုံကြည်မှု"
+        },
+        {
+          "id": "kanji_w01_d02_013",
+          "type": "kanji",
+          "kanji": "信用",
+          "reading": "しんよう",
+          "english": "trust",
+          "burmese": "ယုံကြည်စိတ်ချမှု"
+        },
+        {
+          "id": "kanji_w01_d02_014",
+          "type": "kanji",
+          "kanji": "信号",
+          "reading": "しんごう",
+          "english": "a signal / a traffic light",
+          "burmese": "မီးပွိုင့်၊ အချက်ပြ"
+        },
+        {
+          "id": "kanji_w01_d02_015",
+          "type": "kanji",
+          "kanji": "～号車",
+          "reading": "ごうしゃ",
+          "english": "carriage number ...",
+          "burmese": "အမှတ်...ရထားတွဲ"
+        },
+        {
+          "id": "kanji_w01_d02_016",
+          "type": "kanji",
+          "kanji": "正確(な)",
+          "reading": "せいかく",
+          "english": "correct, accurate",
+          "burmese": "တိကျမှန်ကန်သော"
+        },
+        {
+          "id": "kanji_w01_d02_017",
+          "type": "kanji",
+          "kanji": "確かめる",
+          "reading": "たしかめる",
+          "english": "confirm/verify",
+          "burmese": "သေချာအောင် စစ်ဆေးသည်"
+        },
+        {
+          "id": "kanji_w01_d02_018",
+          "type": "kanji",
+          "kanji": "確か(な)",
+          "reading": "たしか",
+          "english": "certain",
+          "burmese": "သေချာသော"
+        },
+        {
+          "id": "kanji_w01_d02_019",
+          "type": "kanji",
+          "kanji": "確認",
+          "reading": "かくにん",
+          "english": "confirmation",
+          "burmese": "အတည်ပြုစစ်ဆေးခြင်း"
+        },
+        {
+          "id": "kanji_w01_d02_020",
+          "type": "kanji",
+          "kanji": "認める",
+          "reading": "みとめる",
+          "english": "admit/approve",
+          "burmese": "ဝန်ခံသည်၊ အသိအမှတ်ပြုသည်"
+        },
+        {
+          "id": "kanji_w01_d02_021",
+          "type": "kanji",
+          "kanji": "飛行場",
+          "reading": "ひこうじょう",
+          "english": "an airport",
+          "burmese": "လေဆိပ်"
+        },
+        {
+          "id": "kanji_w01_d02_022",
+          "type": "kanji",
+          "kanji": "飛ぶ",
+          "reading": "とぶ",
+          "english": "fly",
+          "burmese": "ပျံသည်"
+        }
+      ]
+    }
+  ]
+}

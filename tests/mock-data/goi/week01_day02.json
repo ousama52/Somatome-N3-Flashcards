@@ -1,0 +1,27 @@
+{
+  "source": "MOCK Goi",
+  "week": 1,
+  "day": 2,
+  "sections": [
+    {
+      "name": "もっとおぼえましょう",
+      "type": "table",
+      "page": 3,
+      "cards": [
+        {
+          "id": "goi_w01_d02_001",
+          "kanji": "電子レンジ",
+          "reading": "でんしレンジ",
+          "book_english": "microwave",
+          "english": "microwave",
+          "burmese": "မိုက်ခရိုဝေ့ဖ်",
+          "part_of_speech": "noun",
+          "sentence": "",
+          "sentence_reading": "",
+          "sentence_english": "",
+          "sentence_burmese": ""
+        }
+      ]
+    }
+  ]
+}

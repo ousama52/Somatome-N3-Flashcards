@@ -1,0 +1,174 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 3,
+  "day": 6,
+  "sections": [
+    {
+      "name": "携帯電話",
+      "type": "kanji",
+      "page": 55,
+      "cards": [
+        {
+          "id": "kanji_w03_d06_001",
+          "type": "kanji",
+          "kanji": "接続",
+          "reading": "せつぞく",
+          "english": "connect",
+          "burmese": "ချိတ်ဆက်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_002",
+          "type": "kanji",
+          "kanji": "面接",
+          "reading": "めんせつ",
+          "english": "interview",
+          "burmese": "လူတွေ့စစ်ဆေးခြင်း (အင်တာဗျူး)"
+        },
+        {
+          "id": "kanji_w03_d06_003",
+          "type": "kanji",
+          "kanji": "接続",
+          "reading": "せつぞく",
+          "english": "connect",
+          "burmese": "ချိတ်ဆက်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_004",
+          "type": "kanji",
+          "kanji": "続く",
+          "reading": "つづく",
+          "english": "continue",
+          "burmese": "ဆက်လက်ဖြစ်သည်"
+        },
+        {
+          "id": "kanji_w03_d06_005",
+          "type": "kanji",
+          "kanji": "続ける",
+          "reading": "つづける",
+          "english": "continue",
+          "burmese": "ဆက်လက်လုပ်ဆောင်သည်"
+        },
+        {
+          "id": "kanji_w03_d06_006",
+          "type": "kanji",
+          "kanji": "表示",
+          "reading": "ひょうじ",
+          "english": "indication, expression",
+          "burmese": "ဖော်ပြပြသခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_007",
+          "type": "kanji",
+          "kanji": "示す",
+          "reading": "しめす",
+          "english": "show, point out",
+          "burmese": "ညွှန်ပြသည်၊ ပြသသည်"
+        },
+        {
+          "id": "kanji_w03_d06_008",
+          "type": "kanji",
+          "kanji": "指示",
+          "reading": "しじ",
+          "english": "a direction, instruction",
+          "burmese": "ညွှန်ကြားချက်"
+        },
+        {
+          "id": "kanji_w03_d06_009",
+          "type": "kanji",
+          "kanji": "戻る",
+          "reading": "もどる",
+          "english": "return",
+          "burmese": "ပြန်လာသည်၊ ပြန်ရောက်သည်"
+        },
+        {
+          "id": "kanji_w03_d06_010",
+          "type": "kanji",
+          "kanji": "戻す",
+          "reading": "もどす",
+          "english": "return, put back",
+          "burmese": "ပြန်ထားသည်၊ မူလနေရာပြန်ထားသည်"
+        },
+        {
+          "id": "kanji_w03_d06_011",
+          "type": "kanji",
+          "kanji": "完了",
+          "reading": "かんりょう",
+          "english": "completion",
+          "burmese": "ပြီးစီးခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_012",
+          "type": "kanji",
+          "kanji": "完全(な)",
+          "reading": "かんぜん",
+          "english": "perfect, complete",
+          "burmese": "ပြည့်စုံသော၊ စုံလင်သော"
+        },
+        {
+          "id": "kanji_w03_d06_013",
+          "type": "kanji",
+          "kanji": "了解",
+          "reading": "りょうかい",
+          "english": "understand, agree",
+          "burmese": "နားလည်သဘောတူခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_014",
+          "type": "kanji",
+          "kanji": "終了",
+          "reading": "しゅうりょう",
+          "english": "end, expiration",
+          "burmese": "ပြီးဆုံးခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_015",
+          "type": "kanji",
+          "kanji": "登録",
+          "reading": "とうろく",
+          "english": "registration",
+          "burmese": "မှတ်ပုံတင်ခြင်း၊ စာရင်းသွင်းခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_016",
+          "type": "kanji",
+          "kanji": "登る",
+          "reading": "のぼる",
+          "english": "climb",
+          "burmese": "တက်သည်"
+        },
+        {
+          "id": "kanji_w03_d06_017",
+          "type": "kanji",
+          "kanji": "登山",
+          "reading": "とざん",
+          "english": "mountain climbing",
+          "burmese": "တောင်တက်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_018",
+          "type": "kanji",
+          "kanji": "記録",
+          "reading": "きろく",
+          "english": "a record",
+          "burmese": "မှတ်တမ်း"
+        },
+        {
+          "id": "kanji_w03_d06_019",
+          "type": "kanji",
+          "kanji": "録音",
+          "reading": "ろくおん",
+          "english": "record (sound)",
+          "burmese": "အသံသွင်းခြင်း"
+        },
+        {
+          "id": "kanji_w03_d06_020",
+          "type": "kanji",
+          "kanji": "録画",
+          "reading": "ろくが",
+          "english": "record (video)",
+          "burmese": "ဗီဒီယိုရိုက်ကူးသိမ်းဆည်းခြင်း"
+        }
+      ]
+    }
+  ]
+}

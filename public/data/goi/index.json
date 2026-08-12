@@ -1,0 +1,214 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "days": [
+        {
+          "day": 1,
+          "file": "week01_day01.json",
+          "cards": 43
+        },
+        {
+          "day": 2,
+          "file": "week01_day02.json",
+          "cards": 32
+        },
+        {
+          "day": 3,
+          "file": "week01_day03.json",
+          "cards": 36
+        },
+        {
+          "day": 4,
+          "file": "week01_day04.json",
+          "cards": 37
+        },
+        {
+          "day": 5,
+          "file": "week01_day05.json",
+          "cards": 25
+        },
+        {
+          "day": 6,
+          "file": "week01_day06.json",
+          "cards": 40
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "days": [
+        {
+          "day": 1,
+          "file": "week02_day01.json",
+          "cards": 49
+        },
+        {
+          "day": 2,
+          "file": "week02_day02.json",
+          "cards": 36
+        },
+        {
+          "day": 3,
+          "file": "week02_day03.json",
+          "cards": 31
+        },
+        {
+          "day": 4,
+          "file": "week02_day04.json",
+          "cards": 30
+        },
+        {
+          "day": 5,
+          "file": "week02_day05.json",
+          "cards": 35
+        },
+        {
+          "day": 6,
+          "file": "week02_day06.json",
+          "cards": 40
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "days": [
+        {
+          "day": 1,
+          "file": "week03_day01.json",
+          "cards": 36
+        },
+        {
+          "day": 2,
+          "file": "week03_day02.json",
+          "cards": 38
+        },
+        {
+          "day": 3,
+          "file": "week03_day03.json",
+          "cards": 38
+        },
+        {
+          "day": 4,
+          "file": "week03_day04.json",
+          "cards": 31
+        },
+        {
+          "day": 5,
+          "file": "week03_day05.json",
+          "cards": 36
+        },
+        {
+          "day": 6,
+          "file": "week03_day06.json",
+          "cards": 28
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "days": [
+        {
+          "day": 1,
+          "file": "week04_day01.json",
+          "cards": 38
+        },
+        {
+          "day": 2,
+          "file": "week04_day02.json",
+          "cards": 39
+        },
+        {
+          "day": 3,
+          "file": "week04_day03.json",
+          "cards": 31
+        },
+        {
+          "day": 4,
+          "file": "week04_day04.json",
+          "cards": 34
+        },
+        {
+          "day": 5,
+          "file": "week04_day05.json",
+          "cards": 25
+        },
+        {
+          "day": 6,
+          "file": "week04_day06.json",
+          "cards": 23
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "days": [
+        {
+          "day": 1,
+          "file": "week05_day01.json",
+          "cards": 59
+        },
+        {
+          "day": 2,
+          "file": "week05_day02.json",
+          "cards": 31
+        },
+        {
+          "day": 3,
+          "file": "week05_day03.json",
+          "cards": 36
+        },
+        {
+          "day": 4,
+          "file": "week05_day04.json",
+          "cards": 39
+        },
+        {
+          "day": 5,
+          "file": "week05_day05.json",
+          "cards": 40
+        },
+        {
+          "day": 6,
+          "file": "week05_day06.json",
+          "cards": 33
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "days": [
+        {
+          "day": 1,
+          "file": "week06_day01.json",
+          "cards": 37
+        },
+        {
+          "day": 2,
+          "file": "week06_day02.json",
+          "cards": 23
+        },
+        {
+          "day": 3,
+          "file": "week06_day03.json",
+          "cards": 23
+        },
+        {
+          "day": 4,
+          "file": "week06_day04.json",
+          "cards": 35
+        },
+        {
+          "day": 5,
+          "file": "week06_day05.json",
+          "cards": 41
+        },
+        {
+          "day": 6,
+          "file": "week06_day06.json",
+          "cards": 37
+        }
+      ]
+    }
+  ]
+}

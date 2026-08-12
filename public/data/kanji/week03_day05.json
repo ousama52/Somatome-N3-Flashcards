@@ -1,0 +1,206 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 3,
+  "day": 5,
+  "sections": [
+    {
+      "name": "コピー機・留守番電話",
+      "type": "kanji",
+      "page": 53,
+      "cards": [
+        {
+          "id": "kanji_w03_d05_001",
+          "type": "kanji",
+          "kanji": "留学",
+          "reading": "りゅうがく",
+          "english": "study abroad",
+          "burmese": "နိုင်ငံခြားပညာသင်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d05_002",
+          "type": "kanji",
+          "kanji": "留守番",
+          "reading": "るすばん",
+          "english": "stay at home",
+          "burmese": "အိမ်စောင့်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d05_003",
+          "type": "kanji",
+          "kanji": "保留",
+          "reading": "ほりゅう",
+          "english": "reservation / suspension",
+          "burmese": "ဆိုင်းငံ့ထားခြင်း"
+        },
+        {
+          "id": "kanji_w03_d05_004",
+          "type": "kanji",
+          "kanji": "書留",
+          "reading": "かきとめ",
+          "english": "registration (registered mail)",
+          "burmese": "မှတ်ပုံတင်စာ (ရီဂျစ်စတာစာ)"
+        },
+        {
+          "id": "kanji_w03_d05_005",
+          "type": "kanji",
+          "kanji": "守備",
+          "reading": "しゅび",
+          "english": "defence",
+          "burmese": "ခံစစ်၊ ကာကွယ်မှု"
+        },
+        {
+          "id": "kanji_w03_d05_006",
+          "type": "kanji",
+          "kanji": "留守",
+          "reading": "るす",
+          "english": "absence",
+          "burmese": "အိမ်တွင်မရှိခြင်း"
+        },
+        {
+          "id": "kanji_w03_d05_007",
+          "type": "kanji",
+          "kanji": "守る",
+          "reading": "まもる",
+          "english": "protect",
+          "burmese": "ကာကွယ်စောင့်ရှောက်သည်"
+        },
+        {
+          "id": "kanji_w03_d05_008",
+          "type": "kanji",
+          "kanji": "濃い",
+          "reading": "こい",
+          "english": "concentrate, dark (color)",
+          "burmese": "ပြင်းသော၊ (အရောင်)ရင့်သော"
+        },
+        {
+          "id": "kanji_w03_d05_009",
+          "type": "kanji",
+          "kanji": "薄い",
+          "reading": "うすい",
+          "english": "thin (material), light (color), weak (drink)",
+          "burmese": "ပါးသော၊ (အရောင်)ဖျော့သော၊ ပေါ့သော"
+        },
+        {
+          "id": "kanji_w03_d05_010",
+          "type": "kanji",
+          "kanji": "部分",
+          "reading": "ぶぶん",
+          "english": "part",
+          "burmese": "အစိတ်အပိုင်း"
+        },
+        {
+          "id": "kanji_w03_d05_011",
+          "type": "kanji",
+          "kanji": "学部",
+          "reading": "がくぶ",
+          "english": "faculty",
+          "burmese": "ပညာရပ်ဌာနကြီး (တက္ကသိုလ်)"
+        },
+        {
+          "id": "kanji_w03_d05_012",
+          "type": "kanji",
+          "kanji": "部長",
+          "reading": "ぶちょう",
+          "english": "department head / manager",
+          "burmese": "ဌာနမှူး"
+        },
+        {
+          "id": "kanji_w03_d05_013",
+          "type": "kanji",
+          "kanji": "部屋",
+          "reading": "へや",
+          "english": "a room",
+          "burmese": "အခန်း"
+        },
+        {
+          "id": "kanji_w03_d05_014",
+          "type": "kanji",
+          "kanji": "数字",
+          "reading": "すうじ",
+          "english": "number",
+          "burmese": "ကိန်းဂဏန်း"
+        },
+        {
+          "id": "kanji_w03_d05_015",
+          "type": "kanji",
+          "kanji": "数学",
+          "reading": "すうがく",
+          "english": "mathematics",
+          "burmese": "သင်္ချာ"
+        },
+        {
+          "id": "kanji_w03_d05_016",
+          "type": "kanji",
+          "kanji": "数",
+          "reading": "かず",
+          "english": "a number",
+          "burmese": "အရေအတွက်"
+        },
+        {
+          "id": "kanji_w03_d05_017",
+          "type": "kanji",
+          "kanji": "数える",
+          "reading": "かぞえる",
+          "english": "count",
+          "burmese": "ရေတွက်သည်"
+        },
+        {
+          "id": "kanji_w03_d05_018",
+          "type": "kanji",
+          "kanji": "件名",
+          "reading": "けんめい",
+          "english": "subject",
+          "burmese": "အကြောင်းအရာခေါင်းစဉ်"
+        },
+        {
+          "id": "kanji_w03_d05_019",
+          "type": "kanji",
+          "kanji": "事件",
+          "reading": "じけん",
+          "english": "an incident",
+          "burmese": "အမှုအခင်း၊ ဖြစ်ရပ်"
+        },
+        {
+          "id": "kanji_w03_d05_020",
+          "type": "kanji",
+          "kanji": "用件",
+          "reading": "ようけん",
+          "english": "a business/matter",
+          "burmese": "ဆောင်ရွက်ရန်ကိစ္စ"
+        },
+        {
+          "id": "kanji_w03_d05_021",
+          "type": "kanji",
+          "kanji": "再入国",
+          "reading": "さいにゅうこく",
+          "english": "re-enter a country",
+          "burmese": "နိုင်ငံအတွင်းသို့ ပြန်လည်ဝင်ရောက်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d05_022",
+          "type": "kanji",
+          "kanji": "再ダイヤル",
+          "reading": "さいダイヤル",
+          "english": "redial",
+          "burmese": "ဖုန်းနံပါတ်ပြန်ခေါ်ခြင်း (ရီဒိုင်ယယ်)"
+        },
+        {
+          "id": "kanji_w03_d05_023",
+          "type": "kanji",
+          "kanji": "再生",
+          "reading": "さいせい",
+          "english": "regenerate, recycle",
+          "burmese": "ပြန်လည်အသက်သွင်းခြင်း၊ ပြန်လည်အသုံးချခြင်း"
+        },
+        {
+          "id": "kanji_w03_d05_024",
+          "type": "kanji",
+          "kanji": "再来週",
+          "reading": "さらいしゅう",
+          "english": "the week after next",
+          "burmese": "နောက်နှစ်ပတ်မြောက်အပတ်"
+        }
+      ]
+    }
+  ]
+}

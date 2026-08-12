@@ -1,0 +1,206 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 1,
+  "day": 5,
+  "sections": [
+    {
+      "name": "特急電車",
+      "type": "kanji",
+      "page": 19,
+      "cards": [
+        {
+          "id": "kanji_w01_d05_001",
+          "type": "kanji",
+          "kanji": "指定",
+          "reading": "してい",
+          "english": "specify, designate",
+          "burmese": "သတ်မှတ်ခြင်း"
+        },
+        {
+          "id": "kanji_w01_d05_002",
+          "type": "kanji",
+          "kanji": "指定席",
+          "reading": "していせき",
+          "english": "a reserved seat",
+          "burmese": "ကြိုတင်သတ်မှတ်ထားသော ထိုင်ခုံ"
+        },
+        {
+          "id": "kanji_w01_d05_003",
+          "type": "kanji",
+          "kanji": "指",
+          "reading": "ゆび",
+          "english": "a finger",
+          "burmese": "လက်ချောင်း"
+        },
+        {
+          "id": "kanji_w01_d05_004",
+          "type": "kanji",
+          "kanji": "指輪",
+          "reading": "ゆびわ",
+          "english": "a ring",
+          "burmese": "လက်စွပ်"
+        },
+        {
+          "id": "kanji_w01_d05_005",
+          "type": "kanji",
+          "kanji": "定休日",
+          "reading": "ていきゅうび",
+          "english": "a set/regular holiday",
+          "burmese": "ပုံမှန်ပိတ်ရက်"
+        },
+        {
+          "id": "kanji_w01_d05_006",
+          "type": "kanji",
+          "kanji": "安定",
+          "reading": "あんてい",
+          "english": "stable",
+          "burmese": "တည်ငြိမ်မှု"
+        },
+        {
+          "id": "kanji_w01_d05_007",
+          "type": "kanji",
+          "kanji": "不安定",
+          "reading": "ふあんてい",
+          "english": "unstable",
+          "burmese": "မတည်ငြိမ်သော"
+        },
+        {
+          "id": "kanji_w01_d05_008",
+          "type": "kanji",
+          "kanji": "席",
+          "reading": "せき",
+          "english": "a seat",
+          "burmese": "ထိုင်ခုံ၊ နေရာ"
+        },
+        {
+          "id": "kanji_w01_d05_009",
+          "type": "kanji",
+          "kanji": "出席",
+          "reading": "しゅっせき",
+          "english": "attend",
+          "burmese": "တက်ရောက်ခြင်း"
+        },
+        {
+          "id": "kanji_w01_d05_010",
+          "type": "kanji",
+          "kanji": "欠席",
+          "reading": "けっせき",
+          "english": "absence",
+          "burmese": "ပျက်ကွက်ခြင်း"
+        },
+        {
+          "id": "kanji_w01_d05_011",
+          "type": "kanji",
+          "kanji": "自由(な)",
+          "reading": "じゆう",
+          "english": "free",
+          "burmese": "လွတ်လပ်သော"
+        },
+        {
+          "id": "kanji_w01_d05_012",
+          "type": "kanji",
+          "kanji": "自由席",
+          "reading": "じゆうせき",
+          "english": "a non-reserved seat",
+          "burmese": "ကြိုတင်မသတ်မှတ်ထားသော ထိုင်ခုံ"
+        },
+        {
+          "id": "kanji_w01_d05_013",
+          "type": "kanji",
+          "kanji": "理由",
+          "reading": "りゆう",
+          "english": "reason",
+          "burmese": "အကြောင်းပြချက်"
+        },
+        {
+          "id": "kanji_w01_d05_014",
+          "type": "kanji",
+          "kanji": "番号",
+          "reading": "ばんごう",
+          "english": "a number",
+          "burmese": "နံပါတ်"
+        },
+        {
+          "id": "kanji_w01_d05_015",
+          "type": "kanji",
+          "kanji": "〜番",
+          "reading": "ばん",
+          "english": "number ...",
+          "burmese": "အမှတ်..."
+        },
+        {
+          "id": "kanji_w01_d05_016",
+          "type": "kanji",
+          "kanji": "〜番線",
+          "reading": "ばんせん",
+          "english": "line (platform) number ...",
+          "burmese": "ပလက်ဖောင်းအမှတ်..."
+        },
+        {
+          "id": "kanji_w01_d05_017",
+          "type": "kanji",
+          "kanji": "窓",
+          "reading": "まど",
+          "english": "a window",
+          "burmese": "ပြတင်းပေါက်"
+        },
+        {
+          "id": "kanji_w01_d05_018",
+          "type": "kanji",
+          "kanji": "窓口",
+          "reading": "まどぐち",
+          "english": "a teller's window",
+          "burmese": "ဝန်ဆောင်မှုကောင်တာ"
+        },
+        {
+          "id": "kanji_w01_d05_019",
+          "type": "kanji",
+          "kanji": "両側",
+          "reading": "りょうがわ",
+          "english": "both sides",
+          "burmese": "နှစ်ဖက်စလုံး"
+        },
+        {
+          "id": "kanji_w01_d05_020",
+          "type": "kanji",
+          "kanji": "窓側",
+          "reading": "まどがわ",
+          "english": "a window seat",
+          "burmese": "ပြတင်းပေါက်ဘက် (ထိုင်ခုံ)"
+        },
+        {
+          "id": "kanji_w01_d05_021",
+          "type": "kanji",
+          "kanji": "右側",
+          "reading": "みぎがわ",
+          "english": "the right side",
+          "burmese": "ညာဘက်"
+        },
+        {
+          "id": "kanji_w01_d05_022",
+          "type": "kanji",
+          "kanji": "通路",
+          "reading": "つうろ",
+          "english": "an aisle",
+          "burmese": "လူသွားလမ်းကြား"
+        },
+        {
+          "id": "kanji_w01_d05_023",
+          "type": "kanji",
+          "kanji": "道路",
+          "reading": "どうろ",
+          "english": "a road",
+          "burmese": "လမ်း"
+        },
+        {
+          "id": "kanji_w01_d05_024",
+          "type": "kanji",
+          "kanji": "線路",
+          "reading": "せんろ",
+          "english": "a railway",
+          "burmese": "ရထားသံလမ်း"
+        }
+      ]
+    }
+  ]
+}

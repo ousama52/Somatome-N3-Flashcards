@@ -1,0 +1,214 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 1,
+  "day": 6,
+  "sections": [
+    {
+      "name": "バス",
+      "type": "kanji",
+      "page": 21,
+      "cards": [
+        {
+          "id": "kanji_w01_d06_001",
+          "type": "kanji",
+          "kanji": "停車",
+          "reading": "ていしゃ",
+          "english": "stop a vehicle",
+          "burmese": "ယာဉ်ရပ်နားခြင်း"
+        },
+        {
+          "id": "kanji_w01_d06_002",
+          "type": "kanji",
+          "kanji": "バス停",
+          "reading": "バスてい",
+          "english": "a bus stop",
+          "burmese": "ဘတ်စ်ကားမှတ်တိုင်"
+        },
+        {
+          "id": "kanji_w01_d06_003",
+          "type": "kanji",
+          "kanji": "整理",
+          "reading": "せいり",
+          "english": "tidy",
+          "burmese": "စနစ်တကျစီစဉ်ခြင်း၊ ရှင်းလင်းခြင်း"
+        },
+        {
+          "id": "kanji_w01_d06_004",
+          "type": "kanji",
+          "kanji": "整理券",
+          "reading": "せいりけん",
+          "english": "numbered ticket (issued at cinemas, etc. to indicate the order in which people may enter)",
+          "burmese": "အစဉ်လိုက်နံပါတ်လက်မှတ်"
+        },
+        {
+          "id": "kanji_w01_d06_005",
+          "type": "kanji",
+          "kanji": "駐車券",
+          "reading": "ちゅうしゃけん",
+          "english": "a parking ticket",
+          "burmese": "ကားရပ်နားလက်မှတ်"
+        },
+        {
+          "id": "kanji_w01_d06_006",
+          "type": "kanji",
+          "kanji": "回数券",
+          "reading": "かいすうけん",
+          "english": "(book of) commuter ticket(s)",
+          "burmese": "အကြိမ်ရေလက်မှတ် (လက်မှတ်စုစည်း)"
+        },
+        {
+          "id": "kanji_w01_d06_007",
+          "type": "kanji",
+          "kanji": "乗車券",
+          "reading": "じょうしゃけん",
+          "english": "a (boarding) ticket",
+          "burmese": "ယာဉ်စီးလက်မှတ်"
+        },
+        {
+          "id": "kanji_w01_d06_008",
+          "type": "kanji",
+          "kanji": "現金",
+          "reading": "げんきん",
+          "english": "cash",
+          "burmese": "ငွေသား"
+        },
+        {
+          "id": "kanji_w01_d06_009",
+          "type": "kanji",
+          "kanji": "現れる",
+          "reading": "あらわれる",
+          "english": "appear",
+          "burmese": "ပေါ်ထွက်လာသည်"
+        },
+        {
+          "id": "kanji_w01_d06_010",
+          "type": "kanji",
+          "kanji": "表現",
+          "reading": "ひょうげん",
+          "english": "expression",
+          "burmese": "ဖော်ပြမှု၊ ထုတ်ဖော်မှု"
+        },
+        {
+          "id": "kanji_w01_d06_011",
+          "type": "kanji",
+          "kanji": "両親",
+          "reading": "りょうしん",
+          "english": "parents",
+          "burmese": "မိဘ"
+        },
+        {
+          "id": "kanji_w01_d06_012",
+          "type": "kanji",
+          "kanji": "〜両",
+          "reading": "〜りょう",
+          "english": "... cars on a train",
+          "burmese": "ရထားတွဲ...တွဲ"
+        },
+        {
+          "id": "kanji_w01_d06_013",
+          "type": "kanji",
+          "kanji": "取り替える",
+          "reading": "とりかえる",
+          "english": "exchange",
+          "burmese": "လဲလှယ်သည်"
+        },
+        {
+          "id": "kanji_w01_d06_014",
+          "type": "kanji",
+          "kanji": "着替える",
+          "reading": "きがえる",
+          "english": "change your clothes",
+          "burmese": "အဝတ်လဲသည်"
+        },
+        {
+          "id": "kanji_w01_d06_015",
+          "type": "kanji",
+          "kanji": "両替",
+          "reading": "りょうがえ",
+          "english": "exchange",
+          "burmese": "ငွေလဲလှယ်ခြင်း"
+        },
+        {
+          "id": "kanji_w01_d06_016",
+          "type": "kanji",
+          "kanji": "優先席",
+          "reading": "ゆうせんせき",
+          "english": "a priority seat",
+          "burmese": "ဦးစားပေးထိုင်ခုံ"
+        },
+        {
+          "id": "kanji_w01_d06_017",
+          "type": "kanji",
+          "kanji": "優しい",
+          "reading": "やさしい",
+          "english": "kind",
+          "burmese": "ကြင်နာသော၊ သဘောကောင်းသော"
+        },
+        {
+          "id": "kanji_w01_d06_018",
+          "type": "kanji",
+          "kanji": "女優",
+          "reading": "じょゆう",
+          "english": "an actress",
+          "burmese": "မင်းသမီး"
+        },
+        {
+          "id": "kanji_w01_d06_019",
+          "type": "kanji",
+          "kanji": "座席",
+          "reading": "ざせき",
+          "english": "a seat",
+          "burmese": "ထိုင်ခုံ"
+        },
+        {
+          "id": "kanji_w01_d06_020",
+          "type": "kanji",
+          "kanji": "座る",
+          "reading": "すわる",
+          "english": "sit",
+          "burmese": "ထိုင်သည်"
+        },
+        {
+          "id": "kanji_w01_d06_021",
+          "type": "kanji",
+          "kanji": "正座",
+          "reading": "せいざ",
+          "english": "sit on the floor Japanese style",
+          "burmese": "ဒူးထောက်ထိုင်ခြင်း (ဂျပန်ရိုးရာပုံစံ)"
+        },
+        {
+          "id": "kanji_w01_d06_022",
+          "type": "kanji",
+          "kanji": "降車口",
+          "reading": "こうしゃぐち",
+          "english": "exit (for getting off)",
+          "burmese": "ယာဉ်မှဆင်းရန်ပေါက်"
+        },
+        {
+          "id": "kanji_w01_d06_023",
+          "type": "kanji",
+          "kanji": "降りる",
+          "reading": "おりる",
+          "english": "get off",
+          "burmese": "ဆင်းသည်"
+        },
+        {
+          "id": "kanji_w01_d06_024",
+          "type": "kanji",
+          "kanji": "以降",
+          "reading": "いこう",
+          "english": "after ...",
+          "burmese": "...နောက်ပိုင်း"
+        },
+        {
+          "id": "kanji_w01_d06_025",
+          "type": "kanji",
+          "kanji": "降る",
+          "reading": "ふる",
+          "english": "fall",
+          "burmese": "(မိုး) ရွာသည်၊ ကျသည်"
+        }
+      ]
+    }
+  ]
+}

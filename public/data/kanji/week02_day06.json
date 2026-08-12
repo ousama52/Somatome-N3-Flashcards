@@ -1,0 +1,158 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 2,
+  "day": 6,
+  "sections": [
+    {
+      "name": "困ったときは",
+      "type": "kanji",
+      "page": 37,
+      "cards": [
+        {
+          "id": "kanji_w02_d06_001",
+          "type": "kanji",
+          "kanji": "困る",
+          "reading": "こまる",
+          "english": "be in trouble",
+          "burmese": "ဒုက္ခရောက်သည်၊ အခက်တွေ့သည်"
+        },
+        {
+          "id": "kanji_w02_d06_002",
+          "type": "kanji",
+          "kanji": "消防",
+          "reading": "しょうぼう",
+          "english": "fire fighting",
+          "burmese": "မီးသတ်"
+        },
+        {
+          "id": "kanji_w02_d06_003",
+          "type": "kanji",
+          "kanji": "消える",
+          "reading": "きえる",
+          "english": "be extinguished, disappear",
+          "burmese": "ငြိမ်းသည်၊ ပျောက်ကွယ်သည်"
+        },
+        {
+          "id": "kanji_w02_d06_004",
+          "type": "kanji",
+          "kanji": "消す",
+          "reading": "けす",
+          "english": "extinguish",
+          "burmese": "ငြှိမ်းသတ်သည်၊ ဖျက်သည်"
+        },
+        {
+          "id": "kanji_w02_d06_005",
+          "type": "kanji",
+          "kanji": "消しゴム",
+          "reading": "けしゴム",
+          "english": "an eraser",
+          "burmese": "ခဲဖျက်"
+        },
+        {
+          "id": "kanji_w02_d06_006",
+          "type": "kanji",
+          "kanji": "予防",
+          "reading": "よぼう",
+          "english": "precaution, prevention",
+          "burmese": "ကြိုတင်ကာကွယ်ခြင်း"
+        },
+        {
+          "id": "kanji_w02_d06_007",
+          "type": "kanji",
+          "kanji": "防ぐ",
+          "reading": "ふせぐ",
+          "english": "prevent",
+          "burmese": "ကာကွယ်တားဆီးသည်"
+        },
+        {
+          "id": "kanji_w02_d06_008",
+          "type": "kanji",
+          "kanji": "救急車",
+          "reading": "きゅうきゅうしゃ",
+          "english": "an ambulance",
+          "burmese": "လူနာတင်ယာဉ်"
+        },
+        {
+          "id": "kanji_w02_d06_009",
+          "type": "kanji",
+          "kanji": "救う",
+          "reading": "すくう",
+          "english": "save",
+          "burmese": "ကယ်တင်သည်"
+        },
+        {
+          "id": "kanji_w02_d06_010",
+          "type": "kanji",
+          "kanji": "警官",
+          "reading": "けいかん",
+          "english": "a police officer",
+          "burmese": "ရဲအရာရှိ၊ ရဲသား"
+        },
+        {
+          "id": "kanji_w02_d06_011",
+          "type": "kanji",
+          "kanji": "警察",
+          "reading": "けいさつ",
+          "english": "police",
+          "burmese": "ရဲတပ်ဖွဲ့"
+        },
+        {
+          "id": "kanji_w02_d06_012",
+          "type": "kanji",
+          "kanji": "警察署",
+          "reading": "けいさつしょ",
+          "english": "a police station",
+          "burmese": "ရဲစခန်း"
+        },
+        {
+          "id": "kanji_w02_d06_013",
+          "type": "kanji",
+          "kanji": "事故",
+          "reading": "じこ",
+          "english": "an accident",
+          "burmese": "မတော်တဆမှု"
+        },
+        {
+          "id": "kanji_w02_d06_014",
+          "type": "kanji",
+          "kanji": "故障",
+          "reading": "こしょう",
+          "english": "break-down, failure",
+          "burmese": "စက်ချို့ယွင်းပျက်စီးခြင်း"
+        },
+        {
+          "id": "kanji_w02_d06_015",
+          "type": "kanji",
+          "kanji": "故○○",
+          "reading": "こ○○",
+          "english": "the late Mr.",
+          "burmese": "ကွယ်လွန်သူ ～"
+        },
+        {
+          "id": "kanji_w02_d06_016",
+          "type": "kanji",
+          "kanji": "伝言",
+          "reading": "でんごん",
+          "english": "a message",
+          "burmese": "မှာကြားချက်၊ မှာစကား"
+        },
+        {
+          "id": "kanji_w02_d06_017",
+          "type": "kanji",
+          "kanji": "伝える",
+          "reading": "つたえる",
+          "english": "convey / communicate",
+          "burmese": "ပြောကြားသည်၊ ဆင့်ဆိုသည်"
+        },
+        {
+          "id": "kanji_w02_d06_018",
+          "type": "kanji",
+          "kanji": "手伝う",
+          "reading": "てつだう",
+          "english": "help",
+          "burmese": "ကူညီသည်"
+        }
+      ]
+    }
+  ]
+}

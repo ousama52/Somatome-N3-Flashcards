@@ -1,0 +1,16 @@
+{
+  "source": "MOCK Kanji",
+  "week": 1,
+  "day": 1,
+  "sections": [
+    {
+      "name": "駐車場",
+      "type": "kanji",
+      "page": 1,
+      "cards": [
+        { "id": "kanji_w01_d01_001", "type": "kanji", "kanji": "駐車", "reading": "ちゅうしゃ", "english": "parking", "burmese": "ကားရပ်နားခြင်း" },
+        { "id": "kanji_w01_d01_002", "type": "kanji", "kanji": "満車", "reading": "まんしゃ", "english": "full (of cars)", "burmese": "ကားနေရာပြည့်" }
+      ]
+    }
+  ]
+}

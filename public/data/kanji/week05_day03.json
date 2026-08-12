@@ -1,0 +1,222 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 5,
+  "day": 3,
+  "sections": [
+    {
+      "name": "日本語クラス",
+      "type": "kanji",
+      "page": 81,
+      "cards": [
+        {
+          "id": "kanji_w05_d03_001",
+          "type": "kanji",
+          "kanji": "練習",
+          "reading": "れんしゅう",
+          "english": "practice",
+          "burmese": "လေ့ကျင့်ခြင်း"
+        },
+        {
+          "id": "kanji_w05_d03_002",
+          "type": "kanji",
+          "kanji": "最近",
+          "reading": "さいきん",
+          "english": "recently",
+          "burmese": "မကြာသေးမီက"
+        },
+        {
+          "id": "kanji_w05_d03_003",
+          "type": "kanji",
+          "kanji": "最後",
+          "reading": "さいご",
+          "english": "last / end",
+          "burmese": "နောက်ဆုံး"
+        },
+        {
+          "id": "kanji_w05_d03_004",
+          "type": "kanji",
+          "kanji": "最初",
+          "reading": "さいしょ",
+          "english": "first / beginning",
+          "burmese": "အစ၊ ပထမဆုံး"
+        },
+        {
+          "id": "kanji_w05_d03_005",
+          "type": "kanji",
+          "kanji": "最も",
+          "reading": "もっとも",
+          "english": "most",
+          "burmese": "အ...ဆုံး (အများဆုံး)"
+        },
+        {
+          "id": "kanji_w05_d03_006",
+          "type": "kanji",
+          "kanji": "適当(な)",
+          "reading": "てきとう",
+          "english": "correct / appropriate",
+          "burmese": "သင့်လျော်သော"
+        },
+        {
+          "id": "kanji_w05_d03_007",
+          "type": "kanji",
+          "kanji": "快適(な)",
+          "reading": "かいてき",
+          "english": "comfortable",
+          "burmese": "သက်တောင့်သက်သာရှိသော"
+        },
+        {
+          "id": "kanji_w05_d03_008",
+          "type": "kanji",
+          "kanji": "選挙",
+          "reading": "せんきょ",
+          "english": "an election",
+          "burmese": "ရွေးကောက်ပွဲ"
+        },
+        {
+          "id": "kanji_w05_d03_009",
+          "type": "kanji",
+          "kanji": "選ぶ",
+          "reading": "えらぶ",
+          "english": "choose",
+          "burmese": "ရွေးချယ်သည်"
+        },
+        {
+          "id": "kanji_w05_d03_010",
+          "type": "kanji",
+          "kanji": "選手",
+          "reading": "せんしゅ",
+          "english": "a player, an athlete",
+          "burmese": "ကစားသမား၊ အားကစားသမား"
+        },
+        {
+          "id": "kanji_w05_d03_011",
+          "type": "kanji",
+          "kanji": "違う",
+          "reading": "ちがう",
+          "english": "different, wrong",
+          "burmese": "မတူသည်၊ မှားသည်"
+        },
+        {
+          "id": "kanji_w05_d03_012",
+          "type": "kanji",
+          "kanji": "間違い",
+          "reading": "まちがい",
+          "english": "a mistake",
+          "burmese": "အမှား"
+        },
+        {
+          "id": "kanji_w05_d03_013",
+          "type": "kanji",
+          "kanji": "間違う",
+          "reading": "まちがう",
+          "english": "make a mistake",
+          "burmese": "မှားယွင်းသည်"
+        },
+        {
+          "id": "kanji_w05_d03_014",
+          "type": "kanji",
+          "kanji": "間違える",
+          "reading": "まちがえる",
+          "english": "make a mistake",
+          "burmese": "မှားယွင်းစွာလုပ်မိသည်"
+        },
+        {
+          "id": "kanji_w05_d03_015",
+          "type": "kanji",
+          "kanji": "直線",
+          "reading": "ちょくせん",
+          "english": "a straight line",
+          "burmese": "မျဉ်းဖြောင့်"
+        },
+        {
+          "id": "kanji_w05_d03_016",
+          "type": "kanji",
+          "kanji": "直る",
+          "reading": "なおる",
+          "english": "be repaired",
+          "burmese": "ပြင်ဆင်ပြီးကောင်းသွားသည်"
+        },
+        {
+          "id": "kanji_w05_d03_017",
+          "type": "kanji",
+          "kanji": "直接",
+          "reading": "ちょくせつ",
+          "english": "direct",
+          "burmese": "တိုက်ရိုက်"
+        },
+        {
+          "id": "kanji_w05_d03_018",
+          "type": "kanji",
+          "kanji": "直す",
+          "reading": "なおす",
+          "english": "fix",
+          "burmese": "ပြုပြင်သည်"
+        },
+        {
+          "id": "kanji_w05_d03_019",
+          "type": "kanji",
+          "kanji": "復習",
+          "reading": "ふくしゅう",
+          "english": "review",
+          "burmese": "ပြန်လည်လေ့လာခြင်း"
+        },
+        {
+          "id": "kanji_w05_d03_020",
+          "type": "kanji",
+          "kanji": "回復",
+          "reading": "かいふく",
+          "english": "recovery/recuperation",
+          "burmese": "ပြန်လည်ကောင်းမွန်လာခြင်း"
+        },
+        {
+          "id": "kanji_w05_d03_021",
+          "type": "kanji",
+          "kanji": "往復",
+          "reading": "おうふく",
+          "english": "a round trip",
+          "burmese": "အသွားအပြန်ခရီး"
+        },
+        {
+          "id": "kanji_w05_d03_022",
+          "type": "kanji",
+          "kanji": "辞書",
+          "reading": "じしょ",
+          "english": "a dictionary",
+          "burmese": "အဘိဓာန်"
+        },
+        {
+          "id": "kanji_w05_d03_023",
+          "type": "kanji",
+          "kanji": "辞める",
+          "reading": "やめる",
+          "english": "resign, retire",
+          "burmese": "(အလုပ်မှ) နုတ်ထွက်သည်"
+        },
+        {
+          "id": "kanji_w05_d03_024",
+          "type": "kanji",
+          "kanji": "宿題",
+          "reading": "しゅくだい",
+          "english": "a homework",
+          "burmese": "အိမ်စာ"
+        },
+        {
+          "id": "kanji_w05_d03_025",
+          "type": "kanji",
+          "kanji": "宿",
+          "reading": "やど",
+          "english": "an inn, a hotel",
+          "burmese": "တည်းခိုခန်း"
+        },
+        {
+          "id": "kanji_w05_d03_026",
+          "type": "kanji",
+          "kanji": "下宿",
+          "reading": "げしゅく",
+          "english": "lodgings",
+          "burmese": "တည်းခိုနေထိုင်ခြင်း (ဘော်ဒါဆောင်)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 2,
+  "day": 2,
+  "sections": [
+    {
+      "name": "禁煙",
+      "type": "kanji",
+      "page": 29,
+      "cards": [
+        {
+          "id": "kanji_w02_d02_001",
+          "type": "kanji",
+          "kanji": "禁煙",
+          "reading": "きんえん",
+          "english": "no smoking",
+          "burmese": "ဆေးလိပ်မသောက်ရ"
+        },
+        {
+          "id": "kanji_w02_d02_002",
+          "type": "kanji",
+          "kanji": "煙",
+          "reading": "けむり",
+          "english": "smoke",
+          "burmese": "မီးခိုး"
+        },
+        {
+          "id": "kanji_w02_d02_003",
+          "type": "kanji",
+          "kanji": "本当",
+          "reading": "ほんとう",
+          "english": "the truth",
+          "burmese": "အမှန်တရား၊ တကယ်"
+        },
+        {
+          "id": "kanji_w02_d02_004",
+          "type": "kanji",
+          "kanji": "当○○",
+          "reading": "とう○○",
+          "english": "this ○○",
+          "burmese": "ဤ～၊ ယခု～"
+        },
+        {
+          "id": "kanji_w02_d02_005",
+          "type": "kanji",
+          "kanji": "当たる",
+          "reading": "あたる",
+          "english": "hit/win",
+          "burmese": "ထိမှန်သည်၊ ကံထူးသည်"
+        },
+        {
+          "id": "kanji_w02_d02_006",
+          "type": "kanji",
+          "kanji": "当たり前",
+          "reading": "あたりまえ",
+          "english": "natural, not surprising",
+          "burmese": "ဓမ္မတာ၊ မဆန်းသော"
+        },
+        {
+          "id": "kanji_w02_d02_007",
+          "type": "kanji",
+          "kanji": "全部",
+          "reading": "ぜんぶ",
+          "english": "all/whole",
+          "burmese": "အားလုံး"
+        },
+        {
+          "id": "kanji_w02_d02_008",
+          "type": "kanji",
+          "kanji": "全席",
+          "reading": "ぜんせき",
+          "english": "all seats",
+          "burmese": "ထိုင်ခုံအားလုံး"
+        },
+        {
+          "id": "kanji_w02_d02_009",
+          "type": "kanji",
+          "kanji": "安全(な)",
+          "reading": "あんぜん",
+          "english": "safe",
+          "burmese": "ဘေးကင်းသော"
+        },
+        {
+          "id": "kanji_w02_d02_010",
+          "type": "kanji",
+          "kanji": "客",
+          "reading": "きゃく",
+          "english": "a customer",
+          "burmese": "ဧည့်သည်၊ ဖောက်သည်"
+        },
+        {
+          "id": "kanji_w02_d02_011",
+          "type": "kanji",
+          "kanji": "お客様",
+          "reading": "おきゃくさま",
+          "english": "a customer",
+          "burmese": "ဧည့်သည်တော် (ယဉ်ကျေးသုံး)"
+        },
+        {
+          "id": "kanji_w02_d02_012",
+          "type": "kanji",
+          "kanji": "様子",
+          "reading": "ようす",
+          "english": "appearance/situation",
+          "burmese": "အခြေအနေ၊ ပုံပန်းသဏ္ဌာန်"
+        },
+        {
+          "id": "kanji_w02_d02_013",
+          "type": "kanji",
+          "kanji": "○○様",
+          "reading": "○○さま",
+          "english": "an honorific added to people's names, particularly in letters",
+          "burmese": "နာမည်နောက်ဆက် ရိုသေမှုပြစကားလုံး"
+        },
+        {
+          "id": "kanji_w02_d02_014",
+          "type": "kanji",
+          "kanji": "理解",
+          "reading": "りかい",
+          "english": "understand",
+          "burmese": "နားလည်မှု"
+        },
+        {
+          "id": "kanji_w02_d02_015",
+          "type": "kanji",
+          "kanji": "解答",
+          "reading": "かいとう",
+          "english": "an answer",
+          "burmese": "အဖြေ"
+        },
+        {
+          "id": "kanji_w02_d02_016",
+          "type": "kanji",
+          "kanji": "解説",
+          "reading": "かいせつ",
+          "english": "an explanation",
+          "burmese": "ရှင်းလင်းချက်"
+        },
+        {
+          "id": "kanji_w02_d02_017",
+          "type": "kanji",
+          "kanji": "分解",
+          "reading": "ぶんかい",
+          "english": "take apart",
+          "burmese": "အစိတ်အပိုင်းခွဲဖြုတ်ခြင်း"
+        },
+        {
+          "id": "kanji_w02_d02_018",
+          "type": "kanji",
+          "kanji": "協力",
+          "reading": "きょうりょく",
+          "english": "cooperation",
+          "burmese": "ပူးပေါင်းဆောင်ရွက်မှု"
+        },
+        {
+          "id": "kanji_w02_d02_019",
+          "type": "kanji",
+          "kanji": "願う",
+          "reading": "ねがう",
+          "english": "wish",
+          "burmese": "ဆုတောင်းသည်၊ တောင့်တသည်"
+        }
+      ]
+    }
+  ]
+}

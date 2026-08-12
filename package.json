@@ -1,0 +1,15 @@
+{
+  "name": "somatome-n3-flashcards",
+  "version": "2.3.0",
+  "private": true,
+  "description": "Offline flashcard study app for Nihongo Sōmatome N3 (Vocabulary & Kanji). Runtime is dependency-free static HTML/CSS/JS; devDependencies are for the test suite only.",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9",
+    "@vitest/coverage-v8": "^2.1.9"
+  }
+}

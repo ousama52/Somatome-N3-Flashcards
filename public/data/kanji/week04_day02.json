@@ -1,0 +1,174 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 4,
+  "day": 2,
+  "sections": [
+    {
+      "name": "広告メール",
+      "type": "kanji",
+      "page": 63,
+      "cards": [
+        {
+          "id": "kanji_w04_d02_001",
+          "type": "kanji",
+          "kanji": "広告",
+          "reading": "こうこく",
+          "english": "an advertisement",
+          "burmese": "ကြော်ငြာ"
+        },
+        {
+          "id": "kanji_w04_d02_002",
+          "type": "kanji",
+          "kanji": "便利(な)",
+          "reading": "べんり",
+          "english": "convenient",
+          "burmese": "အဆင်ပြေသော"
+        },
+        {
+          "id": "kanji_w04_d02_003",
+          "type": "kanji",
+          "kanji": "利用",
+          "reading": "りよう",
+          "english": "use",
+          "burmese": "အသုံးပြုခြင်း"
+        },
+        {
+          "id": "kanji_w04_d02_004",
+          "type": "kanji",
+          "kanji": "割る",
+          "reading": "わる",
+          "english": "break",
+          "burmese": "ခွဲသည်၊ ကွဲအောင်လုပ်သည်"
+        },
+        {
+          "id": "kanji_w04_d02_005",
+          "type": "kanji",
+          "kanji": "割合",
+          "reading": "わりあい",
+          "english": "a ratio, a percentage",
+          "burmese": "အချိုး၊ ရာခိုင်နှုန်း"
+        },
+        {
+          "id": "kanji_w04_d02_006",
+          "type": "kanji",
+          "kanji": "割れる",
+          "reading": "われる",
+          "english": "crack/cleave",
+          "burmese": "ကွဲသည်"
+        },
+        {
+          "id": "kanji_w04_d02_007",
+          "type": "kanji",
+          "kanji": "割引",
+          "reading": "わりびき",
+          "english": "a discount",
+          "burmese": "လျှော့စျေး"
+        },
+        {
+          "id": "kanji_w04_d02_008",
+          "type": "kanji",
+          "kanji": "〜倍",
+          "reading": "ばい",
+          "english": "... times (quantity - e.g. twice as many)",
+          "burmese": "~ဆ (အဆ)"
+        },
+        {
+          "id": "kanji_w04_d02_009",
+          "type": "kanji",
+          "kanji": "倍",
+          "reading": "ばい",
+          "english": "double (= 2 times)",
+          "burmese": "နှစ်ဆ"
+        },
+        {
+          "id": "kanji_w04_d02_010",
+          "type": "kanji",
+          "kanji": "値段",
+          "reading": "ねだん",
+          "english": "a price",
+          "burmese": "စျေးနှုန်း"
+        },
+        {
+          "id": "kanji_w04_d02_011",
+          "type": "kanji",
+          "kanji": "値上げ",
+          "reading": "ねあげ",
+          "english": "a price increase",
+          "burmese": "စျေးနှုန်းတိုးမြှင့်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d02_012",
+          "type": "kanji",
+          "kanji": "値下げ",
+          "reading": "ねさげ",
+          "english": "a price reduction",
+          "burmese": "စျေးနှုန်းလျှော့ချခြင်း"
+        },
+        {
+          "id": "kanji_w04_d02_013",
+          "type": "kanji",
+          "kanji": "商品",
+          "reading": "しょうひん",
+          "english": "goods",
+          "burmese": "ကုန်ပစ္စည်း"
+        },
+        {
+          "id": "kanji_w04_d02_014",
+          "type": "kanji",
+          "kanji": "商店",
+          "reading": "しょうてん",
+          "english": "a shop",
+          "burmese": "ကုန်ဆိုင်"
+        },
+        {
+          "id": "kanji_w04_d02_015",
+          "type": "kanji",
+          "kanji": "支店",
+          "reading": "してん",
+          "english": "a branch",
+          "burmese": "ဆိုင်ခွဲ"
+        },
+        {
+          "id": "kanji_w04_d02_016",
+          "type": "kanji",
+          "kanji": "本店",
+          "reading": "ほんてん",
+          "english": "the main branch of a store",
+          "burmese": "ပင်မဆိုင်"
+        },
+        {
+          "id": "kanji_w04_d02_017",
+          "type": "kanji",
+          "kanji": "支社",
+          "reading": "ししゃ",
+          "english": "a branch office",
+          "burmese": "ရုံးခွဲ"
+        },
+        {
+          "id": "kanji_w04_d02_018",
+          "type": "kanji",
+          "kanji": "本社",
+          "reading": "ほんしゃ",
+          "english": "the head office",
+          "burmese": "ရုံးချုပ်"
+        },
+        {
+          "id": "kanji_w04_d02_019",
+          "type": "kanji",
+          "kanji": "払う",
+          "reading": "はらう",
+          "english": "pay",
+          "burmese": "ငွေပေးချေသည်"
+        },
+        {
+          "id": "kanji_w04_d02_020",
+          "type": "kanji",
+          "kanji": "支払い",
+          "reading": "しはらい",
+          "english": "a payment",
+          "burmese": "ငွေပေးချေမှု"
+        }
+      ]
+    }
+  ]
+}

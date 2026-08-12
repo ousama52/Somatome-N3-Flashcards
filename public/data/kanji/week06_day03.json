@@ -1,0 +1,174 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 6,
+  "day": 3,
+  "sections": [
+    {
+      "name": "スポーツ記事",
+      "type": "kanji",
+      "page": 97,
+      "cards": [
+        {
+          "id": "kanji_w06_d03_001",
+          "type": "kanji",
+          "kanji": "地球",
+          "reading": "ちきゅう",
+          "english": "the earth",
+          "burmese": "ကမ္ဘာဂြိုဟ်"
+        },
+        {
+          "id": "kanji_w06_d03_002",
+          "type": "kanji",
+          "kanji": "電球",
+          "reading": "でんきゅう",
+          "english": "a light bulb",
+          "burmese": "မီးသီး"
+        },
+        {
+          "id": "kanji_w06_d03_003",
+          "type": "kanji",
+          "kanji": "野球",
+          "reading": "やきゅう",
+          "english": "baseball",
+          "burmese": "ဘေ့စ်ဘော"
+        },
+        {
+          "id": "kanji_w06_d03_004",
+          "type": "kanji",
+          "kanji": "決して",
+          "reading": "けっして",
+          "english": "by no means",
+          "burmese": "လုံးဝ(မ~)၊ ဘယ်တော့မှ(မ~)"
+        },
+        {
+          "id": "kanji_w06_d03_005",
+          "type": "kanji",
+          "kanji": "決める",
+          "reading": "きめる",
+          "english": "decide (something)",
+          "burmese": "ဆုံးဖြတ်သည်"
+        },
+        {
+          "id": "kanji_w06_d03_006",
+          "type": "kanji",
+          "kanji": "決定",
+          "reading": "けってい",
+          "english": "a decision",
+          "burmese": "ဆုံးဖြတ်ချက်"
+        },
+        {
+          "id": "kanji_w06_d03_007",
+          "type": "kanji",
+          "kanji": "決まる",
+          "reading": "きまる",
+          "english": "be decided",
+          "burmese": "ဆုံးဖြတ်ပြီးဖြစ်သည်"
+        },
+        {
+          "id": "kanji_w06_d03_008",
+          "type": "kanji",
+          "kanji": "優勝",
+          "reading": "ゆうしょう",
+          "english": "a victory, championship",
+          "burmese": "ချန်ပီယံရရှိခြင်း"
+        },
+        {
+          "id": "kanji_w06_d03_009",
+          "type": "kanji",
+          "kanji": "勝つ",
+          "reading": "かつ",
+          "english": "win",
+          "burmese": "အနိုင်ရသည်"
+        },
+        {
+          "id": "kanji_w06_d03_010",
+          "type": "kanji",
+          "kanji": "決勝",
+          "reading": "けっしょう",
+          "english": "final game",
+          "burmese": "ဗိုလ်လုပွဲ"
+        },
+        {
+          "id": "kanji_w06_d03_011",
+          "type": "kanji",
+          "kanji": "1対2",
+          "reading": "たい",
+          "english": "(a score of) one to two",
+          "burmese": "(ရမှတ်) ၁-၂"
+        },
+        {
+          "id": "kanji_w06_d03_012",
+          "type": "kanji",
+          "kanji": "反対",
+          "reading": "はんたい",
+          "english": "opposite",
+          "burmese": "ဆန့်ကျင်ဘက်"
+        },
+        {
+          "id": "kanji_w06_d03_013",
+          "type": "kanji",
+          "kanji": "流れる",
+          "reading": "ながれる",
+          "english": "flow",
+          "burmese": "စီးဆင်းသည်"
+        },
+        {
+          "id": "kanji_w06_d03_014",
+          "type": "kanji",
+          "kanji": "流す",
+          "reading": "ながす",
+          "english": "let (water, etc.) flow",
+          "burmese": "စီးဆင်းစေသည်"
+        },
+        {
+          "id": "kanji_w06_d03_015",
+          "type": "kanji",
+          "kanji": "勝負",
+          "reading": "しょうぶ",
+          "english": "a match, contest, game",
+          "burmese": "အနိုင်အရှုံးပြိုင်ပွဲ"
+        },
+        {
+          "id": "kanji_w06_d03_016",
+          "type": "kanji",
+          "kanji": "負ける",
+          "reading": "まける",
+          "english": "lose",
+          "burmese": "ရှုံးသည်"
+        },
+        {
+          "id": "kanji_w06_d03_017",
+          "type": "kanji",
+          "kanji": "投手",
+          "reading": "とうしゅ",
+          "english": "(baseball) pitcher",
+          "burmese": "(ဘေ့စ်ဘော) ဘောပစ်သမား"
+        },
+        {
+          "id": "kanji_w06_d03_018",
+          "type": "kanji",
+          "kanji": "投げる",
+          "reading": "なげる",
+          "english": "throw",
+          "burmese": "ပစ်သည်"
+        },
+        {
+          "id": "kanji_w06_d03_019",
+          "type": "kanji",
+          "kanji": "結果",
+          "reading": "けっか",
+          "english": "a result",
+          "burmese": "ရလဒ်"
+        },
+        {
+          "id": "kanji_w06_d03_020",
+          "type": "kanji",
+          "kanji": "果物",
+          "reading": "くだもの",
+          "english": "fruit",
+          "burmese": "သစ်သီး"
+        }
+      ]
+    }
+  ]
+}

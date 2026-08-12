@@ -1,0 +1,174 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 6,
+  "day": 6,
+  "sections": [
+    {
+      "name": "政治",
+      "type": "kanji",
+      "page": 103,
+      "cards": [
+        {
+          "id": "kanji_w06_d06_001",
+          "type": "kanji",
+          "kanji": "政治",
+          "reading": "せいじ",
+          "english": "politics",
+          "burmese": "နိုင်ငံရေး"
+        },
+        {
+          "id": "kanji_w06_d06_002",
+          "type": "kanji",
+          "kanji": "政治家",
+          "reading": "せいじか",
+          "english": "a politician",
+          "burmese": "နိုင်ငံရေးသမား"
+        },
+        {
+          "id": "kanji_w06_d06_003",
+          "type": "kanji",
+          "kanji": "政府",
+          "reading": "せいふ",
+          "english": "an government, administration",
+          "burmese": "အစိုးရ"
+        },
+        {
+          "id": "kanji_w06_d06_004",
+          "type": "kanji",
+          "kanji": "都道府県",
+          "reading": "とどうふけん",
+          "english": "prefectures",
+          "burmese": "(ဂျပန်) စီရင်စုများ"
+        },
+        {
+          "id": "kanji_w06_d06_005",
+          "type": "kanji",
+          "kanji": "改正",
+          "reading": "かいせい",
+          "english": "an amendment",
+          "burmese": "ပြင်ဆင်ချက် (ဥပဒေ)"
+        },
+        {
+          "id": "kanji_w06_d06_006",
+          "type": "kanji",
+          "kanji": "改める",
+          "reading": "あらためる",
+          "english": "①change ②check",
+          "burmese": "ပြင်ဆင်သည်၊ စစ်ဆေးသည်"
+        },
+        {
+          "id": "kanji_w06_d06_007",
+          "type": "kanji",
+          "kanji": "改札口",
+          "reading": "かいさつぐち",
+          "english": "a ticket gate",
+          "burmese": "လက်မှတ်စစ်ဂိတ်"
+        },
+        {
+          "id": "kanji_w06_d06_008",
+          "type": "kanji",
+          "kanji": "否定",
+          "reading": "ひてい",
+          "english": "negation",
+          "burmese": "ငြင်းဆိုခြင်း"
+        },
+        {
+          "id": "kanji_w06_d06_009",
+          "type": "kanji",
+          "kanji": "否定的(な)",
+          "reading": "ひていてき",
+          "english": "negative",
+          "burmese": "အနုတ်လက္ခဏာဆောင်သော"
+        },
+        {
+          "id": "kanji_w06_d06_010",
+          "type": "kanji",
+          "kanji": "国際的(な)",
+          "reading": "こくさいてき",
+          "english": "international",
+          "burmese": "နိုင်ငံတကာဆိုင်ရာ"
+        },
+        {
+          "id": "kanji_w06_d06_011",
+          "type": "kanji",
+          "kanji": "目的",
+          "reading": "もくてき",
+          "english": "an aim, purpose",
+          "burmese": "ရည်ရွယ်ချက်"
+        },
+        {
+          "id": "kanji_w06_d06_012",
+          "type": "kanji",
+          "kanji": "個人的(な)",
+          "reading": "こじんてき",
+          "english": "personal",
+          "burmese": "ကိုယ်ရေးကိုယ်တာ"
+        },
+        {
+          "id": "kanji_w06_d06_013",
+          "type": "kanji",
+          "kanji": "実際に",
+          "reading": "じっさいに",
+          "english": "practice, actual conditions",
+          "burmese": "အမှန်တကယ်၊ လက်တွေ့တွင်"
+        },
+        {
+          "id": "kanji_w06_d06_014",
+          "type": "kanji",
+          "kanji": "実験",
+          "reading": "じっけん",
+          "english": "an experiment",
+          "burmese": "စမ်းသပ်မှု"
+        },
+        {
+          "id": "kanji_w06_d06_015",
+          "type": "kanji",
+          "kanji": "実は",
+          "reading": "じつは",
+          "english": "to tell the truth",
+          "burmese": "အမှန်ကတော့"
+        },
+        {
+          "id": "kanji_w06_d06_016",
+          "type": "kanji",
+          "kanji": "欠点",
+          "reading": "けってん",
+          "english": "a shortcoming",
+          "burmese": "ချို့ယွင်းချက်၊ အားနည်းချက်"
+        },
+        {
+          "id": "kanji_w06_d06_017",
+          "type": "kanji",
+          "kanji": "欠ける",
+          "reading": "かける",
+          "english": "chip, lack",
+          "burmese": "ပဲ့သည်၊ ချို့တဲ့သည်"
+        },
+        {
+          "id": "kanji_w06_d06_018",
+          "type": "kanji",
+          "kanji": "欠席",
+          "reading": "けっせき",
+          "english": "absence",
+          "burmese": "ပျက်ကွက်ခြင်း"
+        },
+        {
+          "id": "kanji_w06_d06_019",
+          "type": "kanji",
+          "kanji": "専門",
+          "reading": "せんもん",
+          "english": "specialty",
+          "burmese": "အထူးပြုနယ်ပယ်"
+        },
+        {
+          "id": "kanji_w06_d06_020",
+          "type": "kanji",
+          "kanji": "専門家",
+          "reading": "せんもんか",
+          "english": "an expert",
+          "burmese": "ကျွမ်းကျင်ပညာရှင်"
+        }
+      ]
+    }
+  ]
+}

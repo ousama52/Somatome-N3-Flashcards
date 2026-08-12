@@ -1,0 +1,6 @@
+# Netlify / Cloudflare Pages redirects.
+# This app has no client-side router; every real file (index.html, style.css,
+# app.js, and everything under /data) is served directly. Static hosts serve
+# existing files before applying this rule, so the fallback below only affects
+# unknown paths and simply returns the app shell.
+/*    /index.html    200

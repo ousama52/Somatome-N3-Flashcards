@@ -1,0 +1,150 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 5,
+  "day": 1,
+  "sections": [
+    {
+      "name": "メールを送る",
+      "type": "kanji",
+      "page": 77,
+      "cards": [
+        {
+          "id": "kanji_w05_d01_001",
+          "type": "kanji",
+          "kanji": "お礼",
+          "reading": "おれい",
+          "english": "thanks",
+          "burmese": "ကျေးဇူးတင်စကား"
+        },
+        {
+          "id": "kanji_w05_d01_002",
+          "type": "kanji",
+          "kanji": "伺う",
+          "reading": "うかがう",
+          "english": "visit, ask (humble form)",
+          "burmese": "သွားရောက်လည်ပတ်သည်၊ မေးမြန်းသည် (နှိမ့်ချသုံးစကား)"
+        },
+        {
+          "id": "kanji_w05_d01_003",
+          "type": "kanji",
+          "kanji": "遅刻",
+          "reading": "ちこく",
+          "english": "tardiness",
+          "burmese": "အချိန်နောက်ကျခြင်း"
+        },
+        {
+          "id": "kanji_w05_d01_004",
+          "type": "kanji",
+          "kanji": "遅い",
+          "reading": "おそい",
+          "english": "slow",
+          "burmese": "နှေးသော၊ နောက်ကျသော"
+        },
+        {
+          "id": "kanji_w05_d01_005",
+          "type": "kanji",
+          "kanji": "遅れる",
+          "reading": "おくれる",
+          "english": "be late",
+          "burmese": "နောက်ကျသည်"
+        },
+        {
+          "id": "kanji_w05_d01_006",
+          "type": "kanji",
+          "kanji": "失礼(な)",
+          "reading": "しつれい",
+          "english": "rudeness",
+          "burmese": "ရိုင်းစိုင်းခြင်း၊ ယဉ်ကျေးမှုမဲ့သော"
+        },
+        {
+          "id": "kanji_w05_d01_007",
+          "type": "kanji",
+          "kanji": "失敗",
+          "reading": "しっぱい",
+          "english": "failure, mistake",
+          "burmese": "ကျရှုံးခြင်း၊ အမှား"
+        },
+        {
+          "id": "kanji_w05_d01_008",
+          "type": "kanji",
+          "kanji": "失礼する",
+          "reading": "しつれい",
+          "english": "be excused",
+          "burmese": "ခွင့်တောင်း၍ ထွက်ခွာသည်"
+        },
+        {
+          "id": "kanji_w05_d01_009",
+          "type": "kanji",
+          "kanji": "汗",
+          "reading": "あせ",
+          "english": "perspiration, sweat",
+          "burmese": "ချွေး"
+        },
+        {
+          "id": "kanji_w05_d01_010",
+          "type": "kanji",
+          "kanji": "汗をかく",
+          "reading": "あせをかく",
+          "english": "sweat",
+          "burmese": "ချွေးထွက်သည်"
+        },
+        {
+          "id": "kanji_w05_d01_011",
+          "type": "kanji",
+          "kanji": "残念(な)",
+          "reading": "ざんねん",
+          "english": "regret, disappointment",
+          "burmese": "စိတ်မကောင်းစရာ၊ နှမြောစရာ"
+        },
+        {
+          "id": "kanji_w05_d01_012",
+          "type": "kanji",
+          "kanji": "記念",
+          "reading": "きねん",
+          "english": "commemoration",
+          "burmese": "အထိမ်းအမှတ်"
+        },
+        {
+          "id": "kanji_w05_d01_013",
+          "type": "kanji",
+          "kanji": "涙",
+          "reading": "なみだ",
+          "english": "tear(s)",
+          "burmese": "မျက်ရည်"
+        },
+        {
+          "id": "kanji_w05_d01_014",
+          "type": "kanji",
+          "kanji": "涙を流す",
+          "reading": "なみだをながす",
+          "english": "weep",
+          "burmese": "မျက်ရည်ကျသည်"
+        },
+        {
+          "id": "kanji_w05_d01_015",
+          "type": "kanji",
+          "kanji": "笑う",
+          "reading": "わらう",
+          "english": "laugh / smile",
+          "burmese": "ရယ်သည်၊ ပြုံးသည်"
+        },
+        {
+          "id": "kanji_w05_d01_016",
+          "type": "kanji",
+          "kanji": "笑顔",
+          "reading": "えがお",
+          "english": "smile / smiling face",
+          "burmese": "ပြုံးရွှင်သောမျက်နှာ"
+        },
+        {
+          "id": "kanji_w05_d01_017",
+          "type": "kanji",
+          "kanji": "笑い",
+          "reading": "わらい",
+          "english": "laughter",
+          "burmese": "ရယ်မောခြင်း"
+        }
+      ]
+    }
+  ]
+}

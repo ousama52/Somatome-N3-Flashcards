@@ -1,0 +1,40 @@
+{
+  "source": "MOCK Goi",
+  "week": 1,
+  "day": 1,
+  "sections": [
+    {
+      "name": "絵をみておぼえましょう",
+      "type": "picture",
+      "page": 1,
+      "cards": [
+        {
+          "id": "goi_w01_d01_001",
+          "kanji": "冷蔵庫",
+          "reading": "れいぞうこ",
+          "book_english": "",
+          "english": "refrigerator",
+          "burmese": "ရေခဲသေတ္တာ",
+          "part_of_speech": "noun",
+          "sentence": "",
+          "sentence_reading": "",
+          "sentence_english": "",
+          "sentence_burmese": ""
+        },
+        {
+          "id": "goi_w01_d01_002",
+          "kanji": "突然",
+          "reading": "とつぜん",
+          "book_english": "",
+          "english": "suddenly",
+          "burmese": "ရုတ်တရက်",
+          "part_of_speech": "adverb",
+          "sentence": "突然雨が降った。",
+          "sentence_reading": "とつぜんあめがふった。",
+          "sentence_english": "It suddenly rained.",
+          "sentence_burmese": "ရုတ်တရက် မိုးရွာသည်။"
+        }
+      ]
+    }
+  ]
+}

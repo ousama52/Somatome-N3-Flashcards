@@ -1,0 +1,214 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 5,
+  "day": 4,
+  "sections": [
+    {
+      "name": "作文",
+      "type": "kanji",
+      "page": 83,
+      "cards": [
+        {
+          "id": "kanji_w05_d04_001",
+          "type": "kanji",
+          "kanji": "昨日",
+          "reading": "さくじつ",
+          "english": "yesterday",
+          "burmese": "မနေ့က"
+        },
+        {
+          "id": "kanji_w05_d04_002",
+          "type": "kanji",
+          "kanji": "昨日",
+          "reading": "きのう",
+          "english": "yesterday",
+          "burmese": "မနေ့က"
+        },
+        {
+          "id": "kanji_w05_d04_003",
+          "type": "kanji",
+          "kanji": "昨夜",
+          "reading": "さくや",
+          "english": "last night",
+          "burmese": "မနေ့ည"
+        },
+        {
+          "id": "kanji_w05_d04_004",
+          "type": "kanji",
+          "kanji": "昨年",
+          "reading": "さくねん",
+          "english": "last year",
+          "burmese": "မနှစ်က"
+        },
+        {
+          "id": "kanji_w05_d04_005",
+          "type": "kanji",
+          "kanji": "○○君",
+          "reading": "くん",
+          "english": "honorific appended to names of males younger than oneself",
+          "burmese": "ကိုယ့်ထက်ငယ်သော ယောက်ျားလေးနာမည်နောက်တွင် တွဲသုံးသောအခေါ်"
+        },
+        {
+          "id": "kanji_w05_d04_006",
+          "type": "kanji",
+          "kanji": "君",
+          "reading": "きみ",
+          "english": "you",
+          "burmese": "မင်း (နင်)"
+        },
+        {
+          "id": "kanji_w05_d04_007",
+          "type": "kanji",
+          "kanji": "結構(な)",
+          "reading": "けっこう",
+          "english": "splendid, nice",
+          "burmese": "ကောင်းမွန်သော"
+        },
+        {
+          "id": "kanji_w05_d04_008",
+          "type": "kanji",
+          "kanji": "結局",
+          "reading": "けっきょく",
+          "english": "after all",
+          "burmese": "နောက်ဆုံးတွင်"
+        },
+        {
+          "id": "kanji_w05_d04_009",
+          "type": "kanji",
+          "kanji": "「いいえ、結構です」",
+          "reading": "けっこう",
+          "english": "No, thank you.",
+          "burmese": "မလိုပါ၊ တော်ပါပြီ"
+        },
+        {
+          "id": "kanji_w05_d04_010",
+          "type": "kanji",
+          "kanji": "結ぶ",
+          "reading": "むす",
+          "english": "tie / connect / conclude",
+          "burmese": "ချည်နှောင်သည်၊ ချိတ်ဆက်သည်"
+        },
+        {
+          "id": "kanji_w05_d04_011",
+          "type": "kanji",
+          "kanji": "結婚",
+          "reading": "けっこん",
+          "english": "a marriage",
+          "burmese": "လက်ထပ်ထိမ်းမြားခြင်း"
+        },
+        {
+          "id": "kanji_w05_d04_012",
+          "type": "kanji",
+          "kanji": "婚約",
+          "reading": "こんやく",
+          "english": "an engagement",
+          "burmese": "စေ့စပ်ကြောင်းလမ်းခြင်း"
+        },
+        {
+          "id": "kanji_w05_d04_013",
+          "type": "kanji",
+          "kanji": "新婚旅行",
+          "reading": "しんこんりょこう",
+          "english": "a honeymoon",
+          "burmese": "ပျားရည်ဆမ်းခရီး"
+        },
+        {
+          "id": "kanji_w05_d04_014",
+          "type": "kanji",
+          "kanji": "祝日",
+          "reading": "しゅくじつ",
+          "english": "a holiday / festival day",
+          "burmese": "အများပြည်သူရုံးပိတ်ရက်၊ ပွဲတော်နေ့"
+        },
+        {
+          "id": "kanji_w05_d04_015",
+          "type": "kanji",
+          "kanji": "祝う",
+          "reading": "いわ",
+          "english": "celebrate/congratulate",
+          "burmese": "ဂုဏ်ပြုကျင်းပသည်"
+        },
+        {
+          "id": "kanji_w05_d04_016",
+          "type": "kanji",
+          "kanji": "お祝い",
+          "reading": "いわ",
+          "english": "celebration/congratulation",
+          "burmese": "ဂုဏ်ပြုခြင်း၊ ဂုဏ်ပြုပွဲ"
+        },
+        {
+          "id": "kanji_w05_d04_017",
+          "type": "kanji",
+          "kanji": "曲",
+          "reading": "きょく",
+          "english": "a piece of music",
+          "burmese": "သီချင်း၊ တေးသွား"
+        },
+        {
+          "id": "kanji_w05_d04_018",
+          "type": "kanji",
+          "kanji": "曲がる",
+          "reading": "ま",
+          "english": "bend, turn a corner",
+          "burmese": "ကွေ့သည်၊ ကွေးသည်"
+        },
+        {
+          "id": "kanji_w05_d04_019",
+          "type": "kanji",
+          "kanji": "曲線",
+          "reading": "きょくせん",
+          "english": "a curve",
+          "burmese": "မျဉ်းကွေး"
+        },
+        {
+          "id": "kanji_w05_d04_020",
+          "type": "kanji",
+          "kanji": "曲げる",
+          "reading": "ま",
+          "english": "bend",
+          "burmese": "ကွေးစေသည်၊ ညွှတ်စေသည်"
+        },
+        {
+          "id": "kanji_w05_d04_021",
+          "type": "kanji",
+          "kanji": "奥さん",
+          "reading": "おく",
+          "english": "another person's wife",
+          "burmese": "သူတစ်ပါး၏ဇနီး"
+        },
+        {
+          "id": "kanji_w05_d04_022",
+          "type": "kanji",
+          "kanji": "奥",
+          "reading": "おく",
+          "english": "inmost",
+          "burmese": "အတွင်းဆုံးနေရာ"
+        },
+        {
+          "id": "kanji_w05_d04_023",
+          "type": "kanji",
+          "kanji": "寝る",
+          "reading": "ね",
+          "english": "sleep",
+          "burmese": "အိပ်သည်"
+        },
+        {
+          "id": "kanji_w05_d04_024",
+          "type": "kanji",
+          "kanji": "昼寝",
+          "reading": "ひるね",
+          "english": "a nap",
+          "burmese": "နေ့လယ်တစ်ရေးအိပ်ခြင်း"
+        },
+        {
+          "id": "kanji_w05_d04_025",
+          "type": "kanji",
+          "kanji": "寝坊",
+          "reading": "ねぼう",
+          "english": "late riser, sleepyhead",
+          "burmese": "အိပ်ပျော်လွန်ခြင်း၊ အအိပ်ကြီးသူ"
+        }
+      ]
+    }
+  ]
+}

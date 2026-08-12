@@ -1,0 +1,174 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 3,
+  "day": 3,
+  "sections": [
+    {
+      "name": "自動販売機",
+      "type": "kanji",
+      "page": 49,
+      "cards": [
+        {
+          "id": "kanji_w03_d03_001",
+          "type": "kanji",
+          "kanji": "販売",
+          "reading": "はんばい",
+          "english": "sell",
+          "burmese": "ရောင်းချခြင်း"
+        },
+        {
+          "id": "kanji_w03_d03_002",
+          "type": "kanji",
+          "kanji": "自動販売機",
+          "reading": "じどうはんばいき",
+          "english": "a vending machine",
+          "burmese": "အလိုအလျောက်အရောင်းစက်"
+        },
+        {
+          "id": "kanji_w03_d03_003",
+          "type": "kanji",
+          "kanji": "飛行機",
+          "reading": "ひこうき",
+          "english": "an airplane",
+          "burmese": "လေယာဉ်ပျံ"
+        },
+        {
+          "id": "kanji_w03_d03_004",
+          "type": "kanji",
+          "kanji": "機会",
+          "reading": "きかい",
+          "english": "an opportunity",
+          "burmese": "အခွင့်အလမ်း၊ အခွင့်အခါ"
+        },
+        {
+          "id": "kanji_w03_d03_005",
+          "type": "kanji",
+          "kanji": "機械",
+          "reading": "きかい",
+          "english": "a machine",
+          "burmese": "စက်ကိရိယာ"
+        },
+        {
+          "id": "kanji_w03_d03_006",
+          "type": "kanji",
+          "kanji": "増加",
+          "reading": "ぞうか",
+          "english": "an increase",
+          "burmese": "တိုးပွားမှု"
+        },
+        {
+          "id": "kanji_w03_d03_007",
+          "type": "kanji",
+          "kanji": "増える",
+          "reading": "ふえる",
+          "english": "increase",
+          "burmese": "တိုးလာသည်၊ များလာသည်"
+        },
+        {
+          "id": "kanji_w03_d03_008",
+          "type": "kanji",
+          "kanji": "増やす",
+          "reading": "ふやす",
+          "english": "increase, add",
+          "burmese": "တိုးအောင်လုပ်သည်၊ များစေသည်"
+        },
+        {
+          "id": "kanji_w03_d03_009",
+          "type": "kanji",
+          "kanji": "減少",
+          "reading": "げんしょう",
+          "english": "a decrease",
+          "burmese": "လျော့နည်းကျဆင်းမှု"
+        },
+        {
+          "id": "kanji_w03_d03_010",
+          "type": "kanji",
+          "kanji": "減る",
+          "reading": "へる",
+          "english": "decrease, reduce",
+          "burmese": "လျော့နည်းလာသည်"
+        },
+        {
+          "id": "kanji_w03_d03_011",
+          "type": "kanji",
+          "kanji": "減らす",
+          "reading": "へらす",
+          "english": "decrease",
+          "burmese": "လျှော့ချသည်"
+        },
+        {
+          "id": "kanji_w03_d03_012",
+          "type": "kanji",
+          "kanji": "量",
+          "reading": "りょう",
+          "english": "quantity",
+          "burmese": "ပမာဏ"
+        },
+        {
+          "id": "kanji_w03_d03_013",
+          "type": "kanji",
+          "kanji": "増量",
+          "reading": "ぞうりょう",
+          "english": "increase the amount",
+          "burmese": "ပမာဏတိုးမြှင့်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d03_014",
+          "type": "kanji",
+          "kanji": "数量",
+          "reading": "すうりょう",
+          "english": "amount",
+          "burmese": "အရေအတွက်ပမာဏ"
+        },
+        {
+          "id": "kanji_w03_d03_015",
+          "type": "kanji",
+          "kanji": "減量",
+          "reading": "げんりょう",
+          "english": "a loss in quantity (weight)",
+          "burmese": "ပမာဏ (ကိုယ်အလေးချိန်) လျှော့ချခြင်း"
+        },
+        {
+          "id": "kanji_w03_d03_016",
+          "type": "kanji",
+          "kanji": "氷",
+          "reading": "こおり",
+          "english": "ice",
+          "burmese": "ရေခဲ"
+        },
+        {
+          "id": "kanji_w03_d03_017",
+          "type": "kanji",
+          "kanji": "返事",
+          "reading": "へんじ",
+          "english": "a reply",
+          "burmese": "အကြောင်းပြန်ချက်"
+        },
+        {
+          "id": "kanji_w03_d03_018",
+          "type": "kanji",
+          "kanji": "返す",
+          "reading": "かえす",
+          "english": "return (something)",
+          "burmese": "ပြန်ပေးသည်"
+        },
+        {
+          "id": "kanji_w03_d03_019",
+          "type": "kanji",
+          "kanji": "返却",
+          "reading": "へんきゃく",
+          "english": "return",
+          "burmese": "ပြန်လည်ပေးအပ်ခြင်း (ပြန်အပ်ခြင်း)"
+        },
+        {
+          "id": "kanji_w03_d03_020",
+          "type": "kanji",
+          "kanji": "(お)湯",
+          "reading": "ゆ",
+          "english": "hot water",
+          "burmese": "ရေနွေး"
+        }
+      ]
+    }
+  ]
+}

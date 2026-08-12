@@ -1,0 +1,182 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 1,
+  "day": 1,
+  "sections": [
+    {
+      "name": "駐車場",
+      "type": "kanji",
+      "page": 11,
+      "cards": [
+        {
+          "id": "kanji_w01_d01_001",
+          "type": "kanji",
+          "kanji": "駐車",
+          "reading": "ちゅうしゃ",
+          "english": "park",
+          "burmese": "ကားရပ်နားခြင်း"
+        },
+        {
+          "id": "kanji_w01_d01_002",
+          "type": "kanji",
+          "kanji": "駐車場",
+          "reading": "ちゅうしゃじょう",
+          "english": "a parking lot",
+          "burmese": "ကားရပ်နားရာနေရာ (ကားပါကင်)"
+        },
+        {
+          "id": "kanji_w01_d01_003",
+          "type": "kanji",
+          "kanji": "無休",
+          "reading": "むきゅう",
+          "english": "work without a holiday",
+          "burmese": "ပိတ်ရက်မရှိ"
+        },
+        {
+          "id": "kanji_w01_d01_004",
+          "type": "kanji",
+          "kanji": "無理(な)",
+          "reading": "むり",
+          "english": "unreasonable",
+          "burmese": "မဖြစ်နိုင်သော၊ အကျိုးအကြောင်းမညီသော"
+        },
+        {
+          "id": "kanji_w01_d01_005",
+          "type": "kanji",
+          "kanji": "無料",
+          "reading": "むりょう",
+          "english": "free of charge",
+          "burmese": "အခမဲ့"
+        },
+        {
+          "id": "kanji_w01_d01_006",
+          "type": "kanji",
+          "kanji": "無い",
+          "reading": "ない",
+          "english": "does not exist, do not have, gone",
+          "burmese": "မရှိ"
+        },
+        {
+          "id": "kanji_w01_d01_007",
+          "type": "kanji",
+          "kanji": "満車",
+          "reading": "まんしゃ",
+          "english": "full (of cars)",
+          "burmese": "ကားနေရာပြည့်"
+        },
+        {
+          "id": "kanji_w01_d01_008",
+          "type": "kanji",
+          "kanji": "不満(な)",
+          "reading": "ふまん",
+          "english": "dissatisfied",
+          "burmese": "မကျေနပ်သော"
+        },
+        {
+          "id": "kanji_w01_d01_009",
+          "type": "kanji",
+          "kanji": "満員",
+          "reading": "まんいん",
+          "english": "full (of people)",
+          "burmese": "လူပြည့်"
+        },
+        {
+          "id": "kanji_w01_d01_010",
+          "type": "kanji",
+          "kanji": "方向",
+          "reading": "ほうこう",
+          "english": "direction",
+          "burmese": "ဦးတည်ချက်၊ လားရာ"
+        },
+        {
+          "id": "kanji_w01_d01_011",
+          "type": "kanji",
+          "kanji": "向かう",
+          "reading": "むかう",
+          "english": "go forward",
+          "burmese": "ဦးတည်သွားသည်"
+        },
+        {
+          "id": "kanji_w01_d01_012",
+          "type": "kanji",
+          "kanji": "向こう",
+          "reading": "むこう",
+          "english": "over there/beyond",
+          "burmese": "ဟိုဘက်၊ အခြားဘက်"
+        },
+        {
+          "id": "kanji_w01_d01_013",
+          "type": "kanji",
+          "kanji": "○○向き",
+          "reading": "むき",
+          "english": "be suitable for ○○",
+          "burmese": "...အတွက် သင့်တော်သော"
+        },
+        {
+          "id": "kanji_w01_d01_014",
+          "type": "kanji",
+          "kanji": "禁止",
+          "reading": "きんし",
+          "english": "prohibition",
+          "burmese": "တားမြစ်ခြင်း"
+        },
+        {
+          "id": "kanji_w01_d01_015",
+          "type": "kanji",
+          "kanji": "関心",
+          "reading": "かんしん",
+          "english": "interest",
+          "burmese": "စိတ်ဝင်စားမှု"
+        },
+        {
+          "id": "kanji_w01_d01_016",
+          "type": "kanji",
+          "kanji": "関する",
+          "reading": "かんする",
+          "english": "related",
+          "burmese": "...နှင့် ပတ်သက်သော"
+        },
+        {
+          "id": "kanji_w01_d01_017",
+          "type": "kanji",
+          "kanji": "関係",
+          "reading": "かんけい",
+          "english": "relation/connection",
+          "burmese": "ဆက်နွယ်မှု၊ ဆက်ဆံရေး"
+        },
+        {
+          "id": "kanji_w01_d01_018",
+          "type": "kanji",
+          "kanji": "係",
+          "reading": "かかり",
+          "english": "person in charge",
+          "burmese": "တာဝန်ခံ"
+        },
+        {
+          "id": "kanji_w01_d01_019",
+          "type": "kanji",
+          "kanji": "無断",
+          "reading": "むだん",
+          "english": "without permission",
+          "burmese": "ခွင့်ပြုချက်မရှိဘဲ"
+        },
+        {
+          "id": "kanji_w01_d01_020",
+          "type": "kanji",
+          "kanji": "断る",
+          "reading": "ことわる",
+          "english": "refuse",
+          "burmese": "ငြင်းပယ်သည်"
+        },
+        {
+          "id": "kanji_w01_d01_021",
+          "type": "kanji",
+          "kanji": "断水",
+          "reading": "だんすい",
+          "english": "suspension of the water supply",
+          "burmese": "ရေပေးဝေမှု ပြတ်တောက်ခြင်း"
+        }
+      ]
+    }
+  ]
+}

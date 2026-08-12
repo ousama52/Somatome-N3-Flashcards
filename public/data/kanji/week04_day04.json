@@ -1,0 +1,214 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 4,
+  "day": 4,
+  "sections": [
+    {
+      "name": "申込書",
+      "type": "kanji",
+      "page": 67,
+      "cards": [
+        {
+          "id": "kanji_w04_d04_001",
+          "type": "kanji",
+          "kanji": "申し込む",
+          "reading": "もうしこむ",
+          "english": "apply",
+          "burmese": "လျှောက်ထားသည်"
+        },
+        {
+          "id": "kanji_w04_d04_002",
+          "type": "kanji",
+          "kanji": "申告",
+          "reading": "しんこく",
+          "english": "a declaration",
+          "burmese": "ကြေညာတင်ပြခြင်း (အခွန်စသည်)"
+        },
+        {
+          "id": "kanji_w04_d04_003",
+          "type": "kanji",
+          "kanji": "申す",
+          "reading": "もうす",
+          "english": "say (humble form)",
+          "burmese": "ပြောသည် (နှိမ့်ချသုံးစကား)"
+        },
+        {
+          "id": "kanji_w04_d04_004",
+          "type": "kanji",
+          "kanji": "申込書",
+          "reading": "もうしこみしょ",
+          "english": "an application form",
+          "burmese": "လျှောက်လွှာ"
+        },
+        {
+          "id": "kanji_w04_d04_005",
+          "type": "kanji",
+          "kanji": "申請",
+          "reading": "しんせい",
+          "english": "application",
+          "burmese": "လျှောက်ထားခြင်း"
+        },
+        {
+          "id": "kanji_w04_d04_006",
+          "type": "kanji",
+          "kanji": "申し上げる",
+          "reading": "もうしあげる",
+          "english": "say (very humble form)",
+          "burmese": "ပြောကြားသည် (အလွန်နှိမ့်ချသုံးစကား)"
+        },
+        {
+          "id": "kanji_w04_d04_007",
+          "type": "kanji",
+          "kanji": "記入",
+          "reading": "きにゅう",
+          "english": "entry",
+          "burmese": "ဖြည့်စွက်ရေးသွင်းခြင်း"
+        },
+        {
+          "id": "kanji_w04_d04_008",
+          "type": "kanji",
+          "kanji": "記号",
+          "reading": "きごう",
+          "english": "a sign, a symbol",
+          "burmese": "သင်္ကေတ"
+        },
+        {
+          "id": "kanji_w04_d04_009",
+          "type": "kanji",
+          "kanji": "日記",
+          "reading": "にっき",
+          "english": "a diary / journal",
+          "burmese": "နေ့စဉ်မှတ်တမ်း (ဒိုင်ယာရီ)"
+        },
+        {
+          "id": "kanji_w04_d04_010",
+          "type": "kanji",
+          "kanji": "記事",
+          "reading": "きじ",
+          "english": "an article",
+          "burmese": "သတင်းဆောင်းပါး"
+        },
+        {
+          "id": "kanji_w04_d04_011",
+          "type": "kanji",
+          "kanji": "例",
+          "reading": "れい",
+          "english": "an example",
+          "burmese": "ဥပမာ"
+        },
+        {
+          "id": "kanji_w04_d04_012",
+          "type": "kanji",
+          "kanji": "例えば",
+          "reading": "たとえば",
+          "english": "for example",
+          "burmese": "ဥပမာအားဖြင့်"
+        },
+        {
+          "id": "kanji_w04_d04_013",
+          "type": "kanji",
+          "kanji": "年齢",
+          "reading": "ねんれい",
+          "english": "age",
+          "burmese": "အသက်"
+        },
+        {
+          "id": "kanji_w04_d04_014",
+          "type": "kanji",
+          "kanji": "高齢",
+          "reading": "こうれい",
+          "english": "old age",
+          "burmese": "အသက်ကြီးရင့်ခြင်း"
+        },
+        {
+          "id": "kanji_w04_d04_015",
+          "type": "kanji",
+          "kanji": "～歳",
+          "reading": "さい",
+          "english": "... years old",
+          "burmese": "အသက် ~နှစ်"
+        },
+        {
+          "id": "kanji_w04_d04_016",
+          "type": "kanji",
+          "kanji": "二十歳",
+          "reading": "にじゅっさい",
+          "english": "20 years old",
+          "burmese": "အသက် ၂၀ နှစ်"
+        },
+        {
+          "id": "kanji_w04_d04_017",
+          "type": "kanji",
+          "kanji": "二十歳",
+          "reading": "はたち",
+          "english": "20 years old",
+          "burmese": "အသက် ၂၀ နှစ်"
+        },
+        {
+          "id": "kanji_w04_d04_018",
+          "type": "kanji",
+          "kanji": "性別",
+          "reading": "せいべつ",
+          "english": "sex/gender",
+          "burmese": "လိင် (ကျား/မ)"
+        },
+        {
+          "id": "kanji_w04_d04_019",
+          "type": "kanji",
+          "kanji": "女性",
+          "reading": "じょせい",
+          "english": "woman",
+          "burmese": "အမျိုးသမီး"
+        },
+        {
+          "id": "kanji_w04_d04_020",
+          "type": "kanji",
+          "kanji": "性格",
+          "reading": "せいかく",
+          "english": "personality",
+          "burmese": "စရိုက်လက္ခဏာ"
+        },
+        {
+          "id": "kanji_w04_d04_021",
+          "type": "kanji",
+          "kanji": "男性",
+          "reading": "だんせい",
+          "english": "man",
+          "burmese": "အမျိုးသား"
+        },
+        {
+          "id": "kanji_w04_d04_022",
+          "type": "kanji",
+          "kanji": "連休",
+          "reading": "れんきゅう",
+          "english": "a holiday",
+          "burmese": "ရက်ဆက်အားလပ်ရက်"
+        },
+        {
+          "id": "kanji_w04_d04_023",
+          "type": "kanji",
+          "kanji": "連れて行く",
+          "reading": "つれていく",
+          "english": "take someone to ...",
+          "burmese": "ခေါ်သွားသည်"
+        },
+        {
+          "id": "kanji_w04_d04_024",
+          "type": "kanji",
+          "kanji": "連れて来る",
+          "reading": "つれてくる",
+          "english": "bring someone to ...",
+          "burmese": "ခေါ်လာသည်"
+        },
+        {
+          "id": "kanji_w04_d04_025",
+          "type": "kanji",
+          "kanji": "連絡",
+          "reading": "れんらく",
+          "english": "contact/connection",
+          "burmese": "ဆက်သွယ်ခြင်း၊ အဆက်အသွယ်"
+        }
+      ]
+    }
+  ]
+}

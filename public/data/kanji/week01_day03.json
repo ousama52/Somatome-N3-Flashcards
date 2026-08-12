@@ -1,0 +1,118 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 1,
+  "day": 3,
+  "sections": [
+    {
+      "name": "サイン",
+      "type": "kanji",
+      "page": 15,
+      "cards": [
+        {
+          "id": "kanji_w01_d03_001",
+          "type": "kanji",
+          "kanji": "非常(の)",
+          "reading": "ひじょう",
+          "english": "emergency",
+          "burmese": "အရေးပေါ်"
+        },
+        {
+          "id": "kanji_w01_d03_002",
+          "type": "kanji",
+          "kanji": "非常口",
+          "reading": "ひじょうぐち",
+          "english": "an emergency exit",
+          "burmese": "အရေးပေါ်ထွက်ပေါက်"
+        },
+        {
+          "id": "kanji_w01_d03_003",
+          "type": "kanji",
+          "kanji": "非常に",
+          "reading": "ひじょうに",
+          "english": "extremely",
+          "burmese": "အလွန်၊ အင်မတန်"
+        },
+        {
+          "id": "kanji_w01_d03_004",
+          "type": "kanji",
+          "kanji": "日常(の)",
+          "reading": "にちじょう",
+          "english": "usual, everyday",
+          "burmese": "နေ့စဉ်၊ သာမန်"
+        },
+        {
+          "id": "kanji_w01_d03_005",
+          "type": "kanji",
+          "kanji": "正常(な)",
+          "reading": "せいじょう",
+          "english": "normal",
+          "burmese": "ပုံမှန်"
+        },
+        {
+          "id": "kanji_w01_d03_006",
+          "type": "kanji",
+          "kanji": "〜階",
+          "reading": "〜かい",
+          "english": "floor",
+          "burmese": "...ထပ် (အဆောက်အအုံအထပ်)"
+        },
+        {
+          "id": "kanji_w01_d03_007",
+          "type": "kanji",
+          "kanji": "階段",
+          "reading": "かいだん",
+          "english": "stairs",
+          "burmese": "လှေကား"
+        },
+        {
+          "id": "kanji_w01_d03_008",
+          "type": "kanji",
+          "kanji": "箱",
+          "reading": "はこ",
+          "english": "a box",
+          "burmese": "သေတ္တာ၊ ပုံး"
+        },
+        {
+          "id": "kanji_w01_d03_009",
+          "type": "kanji",
+          "kanji": "ごみ箱",
+          "reading": "ごみばこ",
+          "english": "a trash box",
+          "burmese": "အမှိုက်ပုံး"
+        },
+        {
+          "id": "kanji_w01_d03_010",
+          "type": "kanji",
+          "kanji": "危険(な)",
+          "reading": "きけん",
+          "english": "danger",
+          "burmese": "အန္တရာယ်"
+        },
+        {
+          "id": "kanji_w01_d03_011",
+          "type": "kanji",
+          "kanji": "危ない",
+          "reading": "あぶない",
+          "english": "dangerous",
+          "burmese": "အန္တရာယ်ရှိသော"
+        },
+        {
+          "id": "kanji_w01_d03_012",
+          "type": "kanji",
+          "kanji": "危険(な)",
+          "reading": "きけん",
+          "english": "danger",
+          "burmese": "အန္တရာယ်"
+        },
+        {
+          "id": "kanji_w01_d03_013",
+          "type": "kanji",
+          "kanji": "捨てる",
+          "reading": "すてる",
+          "english": "throw away",
+          "burmese": "စွန့်ပစ်သည်"
+        }
+      ]
+    }
+  ]
+}

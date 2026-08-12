@@ -1,0 +1,150 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 6,
+  "day": 5,
+  "sections": [
+    {
+      "name": "地球温暖化",
+      "type": "kanji",
+      "page": 101,
+      "cards": [
+        {
+          "id": "kanji_w06_d05_001",
+          "type": "kanji",
+          "kanji": "文化",
+          "reading": "ぶんか",
+          "english": "culture",
+          "burmese": "ယဉ်ကျေးမှု"
+        },
+        {
+          "id": "kanji_w06_d05_002",
+          "type": "kanji",
+          "kanji": "化学",
+          "reading": "かがく",
+          "english": "chemistry",
+          "burmese": "ဓာတုဗေဒ"
+        },
+        {
+          "id": "kanji_w06_d05_003",
+          "type": "kanji",
+          "kanji": "○○化",
+          "reading": "か",
+          "english": "-ize (change something into something else)",
+          "burmese": "~ပြုခြင်း (~အဖြစ်ပြောင်းလဲခြင်း)"
+        },
+        {
+          "id": "kanji_w06_d05_004",
+          "type": "kanji",
+          "kanji": "化粧",
+          "reading": "けしょう",
+          "english": "makeup",
+          "burmese": "မိတ်ကပ်လိမ်းခြင်း"
+        },
+        {
+          "id": "kanji_w06_d05_005",
+          "type": "kanji",
+          "kanji": "比べる",
+          "reading": "くらべる",
+          "english": "compare",
+          "burmese": "နှိုင်းယှဉ်သည်"
+        },
+        {
+          "id": "kanji_w06_d05_006",
+          "type": "kanji",
+          "kanji": "原料",
+          "reading": "げんりょう",
+          "english": "(raw) material",
+          "burmese": "ကုန်ကြမ်း"
+        },
+        {
+          "id": "kanji_w06_d05_007",
+          "type": "kanji",
+          "kanji": "原因",
+          "reading": "げんいん",
+          "english": "a cause",
+          "burmese": "အကြောင်းရင်း"
+        },
+        {
+          "id": "kanji_w06_d05_008",
+          "type": "kanji",
+          "kanji": "国際(の)",
+          "reading": "こくさい",
+          "english": "international",
+          "burmese": "နိုင်ငံတကာ"
+        },
+        {
+          "id": "kanji_w06_d05_009",
+          "type": "kanji",
+          "kanji": "交際",
+          "reading": "こうさい",
+          "english": "association/dealings (with)",
+          "burmese": "ပေါင်းသင်းဆက်ဆံခြင်း"
+        },
+        {
+          "id": "kanji_w06_d05_010",
+          "type": "kanji",
+          "kanji": "会議",
+          "reading": "かいぎ",
+          "english": "a meeting",
+          "burmese": "အစည်းအဝေး"
+        },
+        {
+          "id": "kanji_w06_d05_011",
+          "type": "kanji",
+          "kanji": "議員",
+          "reading": "ぎいん",
+          "english": "a member of an assembly",
+          "burmese": "လွှတ်တော်အမတ်"
+        },
+        {
+          "id": "kanji_w06_d05_012",
+          "type": "kanji",
+          "kanji": "生活",
+          "reading": "せいかつ",
+          "english": "life / livelihood",
+          "burmese": "လူနေမှုဘဝ"
+        },
+        {
+          "id": "kanji_w06_d05_013",
+          "type": "kanji",
+          "kanji": "活動",
+          "reading": "かつどう",
+          "english": "activity",
+          "burmese": "လှုပ်ရှားမှု"
+        },
+        {
+          "id": "kanji_w06_d05_014",
+          "type": "kanji",
+          "kanji": "大変(な)",
+          "reading": "たいへん",
+          "english": "very, serious",
+          "burmese": "အလွန်၊ ခက်ခဲလေးနက်သော"
+        },
+        {
+          "id": "kanji_w06_d05_015",
+          "type": "kanji",
+          "kanji": "変わる",
+          "reading": "かわる",
+          "english": "change",
+          "burmese": "ပြောင်းလဲသည်"
+        },
+        {
+          "id": "kanji_w06_d05_016",
+          "type": "kanji",
+          "kanji": "変化",
+          "reading": "へんか",
+          "english": "a change",
+          "burmese": "ပြောင်းလဲမှု"
+        },
+        {
+          "id": "kanji_w06_d05_017",
+          "type": "kanji",
+          "kanji": "変える",
+          "reading": "かえる",
+          "english": "change (something)",
+          "burmese": "(တစ်ခုခုကို) ပြောင်းလဲသည်"
+        }
+      ]
+    }
+  ]
+}

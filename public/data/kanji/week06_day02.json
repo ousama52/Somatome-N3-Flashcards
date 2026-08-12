@@ -1,0 +1,182 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 6,
+  "day": 2,
+  "sections": [
+    {
+      "name": "求人広告",
+      "type": "kanji",
+      "page": 95,
+      "cards": [
+        {
+          "id": "kanji_w06_d02_001",
+          "type": "kanji",
+          "kanji": "要求",
+          "reading": "ようきゅう",
+          "english": "a demand, request",
+          "burmese": "တောင်းဆိုချက်"
+        },
+        {
+          "id": "kanji_w06_d02_002",
+          "type": "kanji",
+          "kanji": "請求書",
+          "reading": "せいきゅうしょ",
+          "english": "a bill, invoice",
+          "burmese": "ငွေတောင်းခံလွှာ"
+        },
+        {
+          "id": "kanji_w06_d02_003",
+          "type": "kanji",
+          "kanji": "求人",
+          "reading": "きゅうじん",
+          "english": "'Help Wanted'",
+          "burmese": "အလုပ်ခေါ်စာ (ဝန်ထမ်းခေါ်ယူခြင်း)"
+        },
+        {
+          "id": "kanji_w06_d02_004",
+          "type": "kanji",
+          "kanji": "求める",
+          "reading": "もとめる",
+          "english": "demand, request",
+          "burmese": "တောင်းဆိုသည်၊ ရှာဖွေသည်"
+        },
+        {
+          "id": "kanji_w06_d02_005",
+          "type": "kanji",
+          "kanji": "募集",
+          "reading": "ぼしゅう",
+          "english": "recruitment",
+          "burmese": "ခေါ်ယူစုဆောင်းခြင်း"
+        },
+        {
+          "id": "kanji_w06_d02_006",
+          "type": "kanji",
+          "kanji": "職場",
+          "reading": "しょくば",
+          "english": "a work place",
+          "burmese": "လုပ်ငန်းခွင်"
+        },
+        {
+          "id": "kanji_w06_d02_007",
+          "type": "kanji",
+          "kanji": "転職",
+          "reading": "てんしょく",
+          "english": "change your job",
+          "burmese": "အလုပ်ပြောင်းခြင်း"
+        },
+        {
+          "id": "kanji_w06_d02_008",
+          "type": "kanji",
+          "kanji": "職業",
+          "reading": "しょくぎょう",
+          "english": "an occupation/profession",
+          "burmese": "အလုပ်အကိုင်"
+        },
+        {
+          "id": "kanji_w06_d02_009",
+          "type": "kanji",
+          "kanji": "職員",
+          "reading": "しょくいん",
+          "english": "employees",
+          "burmese": "ဝန်ထမ်း"
+        },
+        {
+          "id": "kanji_w06_d02_010",
+          "type": "kanji",
+          "kanji": "美容院",
+          "reading": "びよういん",
+          "english": "a hairdresser",
+          "burmese": "အလှပြင်ဆိုင်"
+        },
+        {
+          "id": "kanji_w06_d02_011",
+          "type": "kanji",
+          "kanji": "内容",
+          "reading": "ないよう",
+          "english": "contents/substance",
+          "burmese": "အကြောင်းအရာ"
+        },
+        {
+          "id": "kanji_w06_d02_012",
+          "type": "kanji",
+          "kanji": "技術",
+          "reading": "ぎじゅつ",
+          "english": "technique, technology",
+          "burmese": "နည်းပညာ"
+        },
+        {
+          "id": "kanji_w06_d02_013",
+          "type": "kanji",
+          "kanji": "技術者",
+          "reading": "ぎじゅつしゃ",
+          "english": "a technician",
+          "burmese": "နည်းပညာရှင်"
+        },
+        {
+          "id": "kanji_w06_d02_014",
+          "type": "kanji",
+          "kanji": "一般",
+          "reading": "いっぱん",
+          "english": "general, average",
+          "burmese": "ယေဘုယျ၊ သာမန်"
+        },
+        {
+          "id": "kanji_w06_d02_015",
+          "type": "kanji",
+          "kanji": "一般に",
+          "reading": "いっぱんに",
+          "english": "in general",
+          "burmese": "ယေဘုယျအားဖြင့်"
+        },
+        {
+          "id": "kanji_w06_d02_016",
+          "type": "kanji",
+          "kanji": "事務",
+          "reading": "じむ",
+          "english": "office work",
+          "burmese": "ရုံးလုပ်ငန်း"
+        },
+        {
+          "id": "kanji_w06_d02_017",
+          "type": "kanji",
+          "kanji": "事務所",
+          "reading": "じむしょ",
+          "english": "an office",
+          "burmese": "ရုံး၊ ရုံးခန်း"
+        },
+        {
+          "id": "kanji_w06_d02_018",
+          "type": "kanji",
+          "kanji": "公務員",
+          "reading": "こうむいん",
+          "english": "a civil servant, government employee",
+          "burmese": "နိုင်ငံ့ဝန်ထမ်း"
+        },
+        {
+          "id": "kanji_w06_d02_019",
+          "type": "kanji",
+          "kanji": "税務署",
+          "reading": "ぜいむしょ",
+          "english": "tax office",
+          "burmese": "အခွန်ရုံး"
+        },
+        {
+          "id": "kanji_w06_d02_020",
+          "type": "kanji",
+          "kanji": "第1課",
+          "reading": "だいいっか",
+          "english": "Lesson one",
+          "burmese": "ပထမသင်ခန်းစာ"
+        },
+        {
+          "id": "kanji_w06_d02_021",
+          "type": "kanji",
+          "kanji": "課長",
+          "reading": "かちょう",
+          "english": "a section chief",
+          "burmese": "ဌာနစိတ်မှူး"
+        }
+      ]
+    }
+  ]
+}

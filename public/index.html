@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Offline flashcard study app for Nihongo Sōmatome N3 (Vocabulary & Kanji).">
+  <meta name="color-scheme" content="light dark">
+  <title>Sōmatome N3 · Study</title>
+  <!-- Set theme before paint to avoid a flash of the wrong theme -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("somatome-theme");
+        var theme = saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="bg-decor" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <span class="blob b4"></span><span class="blob b5"></span><span class="blob b6"></span>
+    <span class="blob b7"></span><span class="blob b8"></span>
+  </div>
+
+  <div class="app" id="app">
+
+    <!-- ============================ SIDEBAR ============================ -->
+    <aside class="sidebar glass" id="sidebar" aria-label="Controls">
+      <div class="sidebar__top">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true">総</span>
+          <span class="brand__text">Sōmatome&nbsp;N3</span>
+        </div>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <span class="theme-ico theme-ico--sun" aria-hidden="true">☀</span>
+          <span class="theme-ico theme-ico--moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+
+      <div class="sidebar__scroll">
+        <div class="control-group">
+          <div class="control-label">Dataset</div>
+          <div id="dataset-selector" class="segmented" role="group" aria-label="Dataset">
+            <button type="button" class="seg" data-key="goi">Vocabulary</button>
+            <button type="button" class="seg" data-key="kanji">Kanji</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label">Mode</div>
+          <div id="mode-selector" class="segmented" role="group" aria-label="Mode">
+            <button type="button" class="seg" data-mode="browse">Browse</button>
+            <button type="button" class="seg" data-mode="flashcards">Flashcards</button>
+            <button type="button" class="seg seg--review" data-mode="review" id="mode-review">☆ Review</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <div class="control-label control-label--row">
+            <span>Lessons</span>
+            <span class="lesson-actions">
+              <button type="button" id="select-all" class="link-btn">All</button>
+              <button type="button" id="clear-all" class="link-btn">Clear</button>
+            </span>
+          </div>
+          <div id="lesson-tree" class="lesson-tree"></div>
+        </div>
+      </div>
+
+      <div class="sidebar__foot">
+        <div id="selection-summary" class="selection-summary">No lessons selected</div>
+      </div>
+    </aside>
+
+    <div class="scrim" id="scrim" hidden></div>
+
+    <!-- ============================ MAIN ============================ -->
+    <main class="main" id="main">
+      <header class="topbar glass">
+        <button type="button" id="menu-toggle" class="icon-btn menu-toggle" aria-label="Show controls" aria-expanded="false">☰</button>
+
+        <div class="topbar__progress">
+          <div class="progress-line">
+            <span id="progress-lesson" class="progress-lesson">—</span>
+            <span id="progress-count" class="progress-count"></span>
+          </div>
+          <div class="progress-bar" role="progressbar" aria-label="Study progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="progress-fill" class="progress-bar__fill" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="topbar__search">
+          <input type="search" id="search" class="search-input" placeholder="Search 日本語 · English · မြန်မာ" autocomplete="off" aria-label="Search entries">
+        </div>
+      </header>
+
+      <div class="content" id="content">
+        <!-- Browse grid OR flashcard stage rendered here -->
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+    </main>
+  </div>
+
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

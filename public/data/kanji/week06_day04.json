@@ -1,0 +1,158 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 6,
+  "day": 4,
+  "sections": [
+    {
+      "name": "経済",
+      "type": "kanji",
+      "page": 99,
+      "cards": [
+        {
+          "id": "kanji_w06_d04_001",
+          "type": "kanji",
+          "kanji": "戦後",
+          "reading": "せんご",
+          "english": "after the war",
+          "burmese": "စစ်ပြီးခေတ်"
+        },
+        {
+          "id": "kanji_w06_d04_002",
+          "type": "kanji",
+          "kanji": "戦う",
+          "reading": "たたかう",
+          "english": "fight",
+          "burmese": "တိုက်ခိုက်သည်"
+        },
+        {
+          "id": "kanji_w06_d04_003",
+          "type": "kanji",
+          "kanji": "戦争",
+          "reading": "せんそう",
+          "english": "war",
+          "burmese": "စစ်ပွဲ"
+        },
+        {
+          "id": "kanji_w06_d04_004",
+          "type": "kanji",
+          "kanji": "経験",
+          "reading": "けいけん",
+          "english": "an experience",
+          "burmese": "အတွေ့အကြုံ"
+        },
+        {
+          "id": "kanji_w06_d04_005",
+          "type": "kanji",
+          "kanji": "経営",
+          "reading": "けいえい",
+          "english": "management",
+          "burmese": "စီမံခန့်ခွဲမှု"
+        },
+        {
+          "id": "kanji_w06_d04_006",
+          "type": "kanji",
+          "kanji": "経済",
+          "reading": "けいざい",
+          "english": "economy",
+          "burmese": "စီးပွားရေး"
+        },
+        {
+          "id": "kanji_w06_d04_007",
+          "type": "kanji",
+          "kanji": "済む",
+          "reading": "すむ",
+          "english": "finish",
+          "burmese": "ပြီးစီးသည်"
+        },
+        {
+          "id": "kanji_w06_d04_008",
+          "type": "kanji",
+          "kanji": "成長",
+          "reading": "せいちょう",
+          "english": "growth",
+          "burmese": "ကြီးထွားတိုးတက်မှု"
+        },
+        {
+          "id": "kanji_w06_d04_009",
+          "type": "kanji",
+          "kanji": "完成",
+          "reading": "かんせい",
+          "english": "completion",
+          "burmese": "ပြီးမြောက်ခြင်း"
+        },
+        {
+          "id": "kanji_w06_d04_010",
+          "type": "kanji",
+          "kanji": "貿易",
+          "reading": "ぼうえき",
+          "english": "trade",
+          "burmese": "ကုန်သွယ်ရေး"
+        },
+        {
+          "id": "kanji_w06_d04_011",
+          "type": "kanji",
+          "kanji": "貿易",
+          "reading": "ぼうえき",
+          "english": "trade",
+          "burmese": "ကုန်သွယ်ရေး"
+        },
+        {
+          "id": "kanji_w06_d04_012",
+          "type": "kanji",
+          "kanji": "易しい",
+          "reading": "やさしい",
+          "english": "easy, plain, simple",
+          "burmese": "လွယ်ကူသော"
+        },
+        {
+          "id": "kanji_w06_d04_013",
+          "type": "kanji",
+          "kanji": "輸出",
+          "reading": "ゆしゅつ",
+          "english": "export",
+          "burmese": "တင်ပို့ခြင်း (ပို့ကုန်)"
+        },
+        {
+          "id": "kanji_w06_d04_014",
+          "type": "kanji",
+          "kanji": "輸送",
+          "reading": "ゆそう",
+          "english": "transport",
+          "burmese": "သယ်ယူပို့ဆောင်ခြင်း"
+        },
+        {
+          "id": "kanji_w06_d04_015",
+          "type": "kanji",
+          "kanji": "輸入",
+          "reading": "ゆにゅう",
+          "english": "import",
+          "burmese": "တင်သွင်းခြင်း (သွင်းကုန်)"
+        },
+        {
+          "id": "kanji_w06_d04_016",
+          "type": "kanji",
+          "kanji": "相談",
+          "reading": "そうだん",
+          "english": "consultation",
+          "burmese": "တိုင်ပင်ဆွေးနွေးခြင်း"
+        },
+        {
+          "id": "kanji_w06_d04_017",
+          "type": "kanji",
+          "kanji": "相手",
+          "reading": "あいて",
+          "english": "an opponent/competitor",
+          "burmese": "တစ်ဖက်လူ၊ ပြိုင်ဘက်"
+        },
+        {
+          "id": "kanji_w06_d04_018",
+          "type": "kanji",
+          "kanji": "首相",
+          "reading": "しゅしょう",
+          "english": "prime minister",
+          "burmese": "ဝန်ကြီးချုပ်"
+        }
+      ]
+    }
+  ]
+}

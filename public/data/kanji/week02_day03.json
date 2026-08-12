@@ -1,0 +1,166 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 2,
+  "day": 3,
+  "sections": [
+    {
+      "name": "観光地図",
+      "type": "kanji",
+      "page": 31,
+      "cards": [
+        {
+          "id": "kanji_w02_d03_001",
+          "type": "kanji",
+          "kanji": "観光",
+          "reading": "かんこう",
+          "english": "sightseeing",
+          "burmese": "ခရီးသွားလည်ပတ်ခြင်း"
+        },
+        {
+          "id": "kanji_w02_d03_002",
+          "type": "kanji",
+          "kanji": "観客",
+          "reading": "かんきゃく",
+          "english": "spectator, audience",
+          "burmese": "ပရိသတ်၊ ကြည့်ရှုသူ"
+        },
+        {
+          "id": "kanji_w02_d03_003",
+          "type": "kanji",
+          "kanji": "動物園",
+          "reading": "どうぶつえん",
+          "english": "a zoo",
+          "burmese": "တိရစ္ဆာန်ရုံ"
+        },
+        {
+          "id": "kanji_w02_d03_004",
+          "type": "kanji",
+          "kanji": "空港",
+          "reading": "くうこう",
+          "english": "an airport",
+          "burmese": "လေဆိပ်"
+        },
+        {
+          "id": "kanji_w02_d03_005",
+          "type": "kanji",
+          "kanji": "港",
+          "reading": "みなと",
+          "english": "a port",
+          "burmese": "ဆိပ်ကမ်း"
+        },
+        {
+          "id": "kanji_w02_d03_006",
+          "type": "kanji",
+          "kanji": "○○港",
+          "reading": "○○こう",
+          "english": "○○ port",
+          "burmese": "～ဆိပ်ကမ်း"
+        },
+        {
+          "id": "kanji_w02_d03_007",
+          "type": "kanji",
+          "kanji": "遊園地",
+          "reading": "ゆうえんち",
+          "english": "an amusement park",
+          "burmese": "အပန်းဖြေကစားဥယျာဉ်"
+        },
+        {
+          "id": "kanji_w02_d03_008",
+          "type": "kanji",
+          "kanji": "遊ぶ",
+          "reading": "あそぶ",
+          "english": "play",
+          "burmese": "ကစားသည်၊ ပျော်ပါးသည်"
+        },
+        {
+          "id": "kanji_w02_d03_009",
+          "type": "kanji",
+          "kanji": "美術館",
+          "reading": "びじゅつかん",
+          "english": "a museum",
+          "burmese": "အနုပညာပြတိုက်"
+        },
+        {
+          "id": "kanji_w02_d03_010",
+          "type": "kanji",
+          "kanji": "美しい",
+          "reading": "うつくしい",
+          "english": "beautiful",
+          "burmese": "လှပသော"
+        },
+        {
+          "id": "kanji_w02_d03_011",
+          "type": "kanji",
+          "kanji": "美人",
+          "reading": "びじん",
+          "english": "a beautiful woman",
+          "burmese": "လှပသောအမျိုးသမီး"
+        },
+        {
+          "id": "kanji_w02_d03_012",
+          "type": "kanji",
+          "kanji": "美術",
+          "reading": "びじゅつ",
+          "english": "(fine) art",
+          "burmese": "အနုပညာ (ပန်းချီအနုသုခုမ)"
+        },
+        {
+          "id": "kanji_w02_d03_013",
+          "type": "kanji",
+          "kanji": "手術",
+          "reading": "しゅじゅつ",
+          "english": "surgery, operation",
+          "burmese": "ခွဲစိတ်ကုသမှု"
+        },
+        {
+          "id": "kanji_w02_d03_014",
+          "type": "kanji",
+          "kanji": "技術",
+          "reading": "ぎじゅつ",
+          "english": "technique, technology",
+          "burmese": "နည်းပညာ၊ အတတ်ပညာ"
+        },
+        {
+          "id": "kanji_w02_d03_015",
+          "type": "kanji",
+          "kanji": "神社",
+          "reading": "じんじゃ",
+          "english": "a shrine",
+          "burmese": "ရှင်တိုနတ်ကွန်း"
+        },
+        {
+          "id": "kanji_w02_d03_016",
+          "type": "kanji",
+          "kanji": "神様",
+          "reading": "かみさま",
+          "english": "a god",
+          "burmese": "နတ်ဘုရား၊ ဘုရားသခင်"
+        },
+        {
+          "id": "kanji_w02_d03_017",
+          "type": "kanji",
+          "kanji": "神経質(な)",
+          "reading": "しんけいしつ",
+          "english": "nervous",
+          "burmese": "စိုးရိမ်လွယ်သော၊ အာရုံကြောနုသော"
+        },
+        {
+          "id": "kanji_w02_d03_018",
+          "type": "kanji",
+          "kanji": "○○寺",
+          "reading": "○○じ",
+          "english": "○○ Temple",
+          "burmese": "～ဘုရားကျောင်း"
+        },
+        {
+          "id": "kanji_w02_d03_019",
+          "type": "kanji",
+          "kanji": "お寺",
+          "reading": "おてら",
+          "english": "a temple",
+          "burmese": "ဘုန်းတော်ကြီးကျောင်း၊ ဗုဒ္ဓဘုရားကျောင်း"
+        }
+      ]
+    }
+  ]
+}

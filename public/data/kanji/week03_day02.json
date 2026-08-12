@@ -1,0 +1,222 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 3,
+  "day": 2,
+  "sections": [
+    {
+      "name": "消費期限",
+      "type": "kanji",
+      "page": 47,
+      "cards": [
+        {
+          "id": "kanji_w03_d02_001",
+          "type": "kanji",
+          "kanji": "費用",
+          "reading": "ひよう",
+          "english": "an expense, cost",
+          "burmese": "ကုန်ကျစရိတ်"
+        },
+        {
+          "id": "kanji_w03_d02_002",
+          "type": "kanji",
+          "kanji": "旅費",
+          "reading": "りょひ",
+          "english": "travelling expenses",
+          "burmese": "ခရီးစရိတ်"
+        },
+        {
+          "id": "kanji_w03_d02_003",
+          "type": "kanji",
+          "kanji": "消費者",
+          "reading": "しょうひしゃ",
+          "english": "consumers",
+          "burmese": "စားသုံးသူ"
+        },
+        {
+          "id": "kanji_w03_d02_004",
+          "type": "kanji",
+          "kanji": "会費",
+          "reading": "かいひ",
+          "english": "a membership fee",
+          "burmese": "အသင်းဝင်ကြေး"
+        },
+        {
+          "id": "kanji_w03_d02_005",
+          "type": "kanji",
+          "kanji": "期間",
+          "reading": "きかん",
+          "english": "a period of time",
+          "burmese": "အချိန်ကာလ"
+        },
+        {
+          "id": "kanji_w03_d02_006",
+          "type": "kanji",
+          "kanji": "長期",
+          "reading": "ちょうき",
+          "english": "a long period",
+          "burmese": "ကာလရှည်"
+        },
+        {
+          "id": "kanji_w03_d02_007",
+          "type": "kanji",
+          "kanji": "定期券",
+          "reading": "ていきけん",
+          "english": "a commuter pass",
+          "burmese": "ပုံမှန်ခရီးစဉ်လက်မှတ် (ရာသီလက်မှတ်)"
+        },
+        {
+          "id": "kanji_w03_d02_008",
+          "type": "kanji",
+          "kanji": "短期",
+          "reading": "たんき",
+          "english": "a short period",
+          "burmese": "ကာလတို"
+        },
+        {
+          "id": "kanji_w03_d02_009",
+          "type": "kanji",
+          "kanji": "期限",
+          "reading": "きげん",
+          "english": "a time limit",
+          "burmese": "နောက်ဆုံးသတ်မှတ်ရက် (သက်တမ်း)"
+        },
+        {
+          "id": "kanji_w03_d02_010",
+          "type": "kanji",
+          "kanji": "限る",
+          "reading": "かぎる",
+          "english": "limit, restrict",
+          "burmese": "ကန့်သတ်သည်"
+        },
+        {
+          "id": "kanji_w03_d02_011",
+          "type": "kanji",
+          "kanji": "限度",
+          "reading": "げんど",
+          "english": "a limit",
+          "burmese": "အကန့်အသတ်"
+        },
+        {
+          "id": "kanji_w03_d02_012",
+          "type": "kanji",
+          "kanji": "限定",
+          "reading": "げんてい",
+          "english": "limitation",
+          "burmese": "ကန့်သတ်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d02_013",
+          "type": "kanji",
+          "kanji": "○○製",
+          "reading": "せい",
+          "english": "made in/of ○○",
+          "burmese": "〜ထုတ် (ထုတ်လုပ်သည့်နိုင်ငံ/ပစ္စည်း)"
+        },
+        {
+          "id": "kanji_w03_d02_014",
+          "type": "kanji",
+          "kanji": "製品",
+          "reading": "せいひん",
+          "english": "a product",
+          "burmese": "ထုတ်ကုန်ပစ္စည်း"
+        },
+        {
+          "id": "kanji_w03_d02_015",
+          "type": "kanji",
+          "kanji": "製造",
+          "reading": "せいぞう",
+          "english": "manufacture",
+          "burmese": "ထုတ်လုပ်ခြင်း"
+        },
+        {
+          "id": "kanji_w03_d02_016",
+          "type": "kanji",
+          "kanji": "造る",
+          "reading": "つくる",
+          "english": "make",
+          "burmese": "ပြုလုပ်သည်၊ တည်ဆောက်သည်"
+        },
+        {
+          "id": "kanji_w03_d02_017",
+          "type": "kanji",
+          "kanji": "賞",
+          "reading": "しょう",
+          "english": "a prize",
+          "burmese": "ဆု"
+        },
+        {
+          "id": "kanji_w03_d02_018",
+          "type": "kanji",
+          "kanji": "賞金",
+          "reading": "しょうきん",
+          "english": "prize money",
+          "burmese": "ဆုငွေ"
+        },
+        {
+          "id": "kanji_w03_d02_019",
+          "type": "kanji",
+          "kanji": "賞味期限",
+          "reading": "しょうみきげん",
+          "english": "Best before",
+          "burmese": "စားသုံးရန်သင့်သော နောက်ဆုံးရက်"
+        },
+        {
+          "id": "kanji_w03_d02_020",
+          "type": "kanji",
+          "kanji": "賞品",
+          "reading": "しょうひん",
+          "english": "a prize",
+          "burmese": "ဆုပစ္စည်း"
+        },
+        {
+          "id": "kanji_w03_d02_021",
+          "type": "kanji",
+          "kanji": "方法",
+          "reading": "ほうほう",
+          "english": "a method / way",
+          "burmese": "နည်းလမ်း"
+        },
+        {
+          "id": "kanji_w03_d02_022",
+          "type": "kanji",
+          "kanji": "文法",
+          "reading": "ぶんぽう",
+          "english": "grammar",
+          "burmese": "သဒ္ဒါ"
+        },
+        {
+          "id": "kanji_w03_d02_023",
+          "type": "kanji",
+          "kanji": "温度",
+          "reading": "おんど",
+          "english": "temperature",
+          "burmese": "အပူချိန်"
+        },
+        {
+          "id": "kanji_w03_d02_024",
+          "type": "kanji",
+          "kanji": "温かい",
+          "reading": "あたたかい",
+          "english": "warm",
+          "burmese": "နွေးထွေးသော"
+        },
+        {
+          "id": "kanji_w03_d02_025",
+          "type": "kanji",
+          "kanji": "気温",
+          "reading": "きおん",
+          "english": "temperature",
+          "burmese": "လေထုအပူချိန်"
+        },
+        {
+          "id": "kanji_w03_d02_026",
+          "type": "kanji",
+          "kanji": "常温",
+          "reading": "じょうおん",
+          "english": "normal temperature",
+          "burmese": "သာမန်အပူချိန် (အခန်းအပူချိန်)"
+        }
+      ]
+    }
+  ]
+}

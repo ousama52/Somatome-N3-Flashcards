@@ -1,0 +1,150 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 2,
+  "day": 1,
+  "sections": [
+    {
+      "name": "レストラン",
+      "type": "kanji",
+      "page": 27,
+      "cards": [
+        {
+          "id": "kanji_w02_d01_001",
+          "type": "kanji",
+          "kanji": "準備",
+          "reading": "じゅんび",
+          "english": "preparation",
+          "burmese": "ပြင်ဆင်မှု"
+        },
+        {
+          "id": "kanji_w02_d01_002",
+          "type": "kanji",
+          "kanji": "準備",
+          "reading": "じゅんび",
+          "english": "preparation",
+          "burmese": "ပြင်ဆင်မှု"
+        },
+        {
+          "id": "kanji_w02_d01_003",
+          "type": "kanji",
+          "kanji": "備える",
+          "reading": "そなえる",
+          "english": "prepare",
+          "burmese": "ကြိုတင်ပြင်ဆင်သည်"
+        },
+        {
+          "id": "kanji_w02_d01_004",
+          "type": "kanji",
+          "kanji": "営業",
+          "reading": "えいぎょう",
+          "english": "business",
+          "burmese": "လုပ်ငန်းလည်ပတ်ခြင်း၊ အရောင်းလုပ်ငန်း"
+        },
+        {
+          "id": "kanji_w02_d01_005",
+          "type": "kanji",
+          "kanji": "開閉",
+          "reading": "かいへい",
+          "english": "open and shut",
+          "burmese": "အဖွင့်အပိတ်"
+        },
+        {
+          "id": "kanji_w02_d01_006",
+          "type": "kanji",
+          "kanji": "閉まる",
+          "reading": "しまる",
+          "english": "shut/close",
+          "burmese": "ပိတ်သည် (အလိုအလျောက်)"
+        },
+        {
+          "id": "kanji_w02_d01_007",
+          "type": "kanji",
+          "kanji": "閉める",
+          "reading": "しめる",
+          "english": "shut/close",
+          "burmese": "ပိတ်သည်"
+        },
+        {
+          "id": "kanji_w02_d01_008",
+          "type": "kanji",
+          "kanji": "案内",
+          "reading": "あんない",
+          "english": "information",
+          "burmese": "လမ်းညွှန်ခြင်း"
+        },
+        {
+          "id": "kanji_w02_d01_009",
+          "type": "kanji",
+          "kanji": "案",
+          "reading": "あん",
+          "english": "a suggestion, proposal, plan",
+          "burmese": "အကြံပြုချက်၊ အစီအစဉ်"
+        },
+        {
+          "id": "kanji_w02_d01_010",
+          "type": "kanji",
+          "kanji": "家内",
+          "reading": "かない",
+          "english": "wife",
+          "burmese": "ဇနီး (မိမိ၏)"
+        },
+        {
+          "id": "kanji_w02_d01_011",
+          "type": "kanji",
+          "kanji": "内側",
+          "reading": "うちがわ",
+          "english": "inside",
+          "burmese": "အတွင်းဘက်"
+        },
+        {
+          "id": "kanji_w02_d01_012",
+          "type": "kanji",
+          "kanji": "以内",
+          "reading": "いない",
+          "english": "within ...",
+          "burmese": "～အတွင်း"
+        },
+        {
+          "id": "kanji_w02_d01_013",
+          "type": "kanji",
+          "kanji": "国内",
+          "reading": "こくない",
+          "english": "domestic",
+          "burmese": "ပြည်တွင်း"
+        },
+        {
+          "id": "kanji_w02_d01_014",
+          "type": "kanji",
+          "kanji": "予定",
+          "reading": "よてい",
+          "english": "a plan/schedule",
+          "burmese": "အစီအစဉ်၊ ရက်ချိန်းစီမံချက်"
+        },
+        {
+          "id": "kanji_w02_d01_015",
+          "type": "kanji",
+          "kanji": "予習",
+          "reading": "よしゅう",
+          "english": "preparation (pre-study)",
+          "burmese": "ကြိုတင်လေ့လာခြင်း"
+        },
+        {
+          "id": "kanji_w02_d01_016",
+          "type": "kanji",
+          "kanji": "予約",
+          "reading": "よやく",
+          "english": "an appointment/reservation",
+          "burmese": "ကြိုတင်စာရင်းသွင်းခြင်း၊ ဘွတ်ကင်"
+        },
+        {
+          "id": "kanji_w02_d01_017",
+          "type": "kanji",
+          "kanji": "約〜",
+          "reading": "やく〜",
+          "english": "approximately",
+          "burmese": "ခန့်၊ အကြမ်းအားဖြင့်"
+        }
+      ]
+    }
+  ]
+}

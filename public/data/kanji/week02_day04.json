@@ -1,0 +1,158 @@
+{
+  "source": "Nihongo Soumatome N3 Kanji",
+  "week": 2,
+  "day": 4,
+  "sections": [
+    {
+      "name": "街の地図",
+      "type": "kanji",
+      "page": 33,
+      "cards": [
+        {
+          "id": "kanji_w02_d04_001",
+          "type": "kanji",
+          "kanji": "市役所",
+          "reading": "しやくしょ",
+          "english": "the city office",
+          "burmese": "မြို့တော်စည်ပင်ရုံး"
+        },
+        {
+          "id": "kanji_w02_d04_002",
+          "type": "kanji",
+          "kanji": "役員",
+          "reading": "やくいん",
+          "english": "an officer/member",
+          "burmese": "အလုပ်အမှုဆောင်၊ အရာရှိ"
+        },
+        {
+          "id": "kanji_w02_d04_003",
+          "type": "kanji",
+          "kanji": "役に立つ",
+          "reading": "やくにたつ",
+          "english": "useful",
+          "burmese": "အသုံးဝင်သည်"
+        },
+        {
+          "id": "kanji_w02_d04_004",
+          "type": "kanji",
+          "kanji": "郵便",
+          "reading": "ゆうびん",
+          "english": "mail",
+          "burmese": "စာပို့ခြင်း၊ စာတိုက်စနစ်"
+        },
+        {
+          "id": "kanji_w02_d04_005",
+          "type": "kanji",
+          "kanji": "郵便局",
+          "reading": "ゆうびんきょく",
+          "english": "a post office",
+          "burmese": "စာတိုက်"
+        },
+        {
+          "id": "kanji_w02_d04_006",
+          "type": "kanji",
+          "kanji": "薬局",
+          "reading": "やっきょく",
+          "english": "a drug store",
+          "burmese": "ဆေးဆိုင်"
+        },
+        {
+          "id": "kanji_w02_d04_007",
+          "type": "kanji",
+          "kanji": "交番",
+          "reading": "こうばん",
+          "english": "a police box",
+          "burmese": "ရဲကင်းစခန်း"
+        },
+        {
+          "id": "kanji_w02_d04_008",
+          "type": "kanji",
+          "kanji": "交換",
+          "reading": "こうかん",
+          "english": "exchange",
+          "burmese": "လဲလှယ်ခြင်း"
+        },
+        {
+          "id": "kanji_w02_d04_009",
+          "type": "kanji",
+          "kanji": "交通",
+          "reading": "こうつう",
+          "english": "transport",
+          "burmese": "လမ်းပန်းဆက်သွယ်ရေး၊ ယာဉ်အသွားအလာ"
+        },
+        {
+          "id": "kanji_w02_d04_010",
+          "type": "kanji",
+          "kanji": "差",
+          "reading": "さ",
+          "english": "difference",
+          "burmese": "ကွာခြားချက်"
+        },
+        {
+          "id": "kanji_w02_d04_011",
+          "type": "kanji",
+          "kanji": "差し出す",
+          "reading": "さしだす",
+          "english": "hand in",
+          "burmese": "ကမ်းပေးသည်၊ တင်သွင်းသည်"
+        },
+        {
+          "id": "kanji_w02_d04_012",
+          "type": "kanji",
+          "kanji": "差出人",
+          "reading": "さしだしにん",
+          "english": "a sender",
+          "burmese": "ပေးပို့သူ"
+        },
+        {
+          "id": "kanji_w02_d04_013",
+          "type": "kanji",
+          "kanji": "交差点",
+          "reading": "こうさてん",
+          "english": "an intersection",
+          "burmese": "လမ်းဆုံ"
+        },
+        {
+          "id": "kanji_w02_d04_014",
+          "type": "kanji",
+          "kanji": "～点",
+          "reading": "てん",
+          "english": "... points",
+          "burmese": "～မှတ်"
+        },
+        {
+          "id": "kanji_w02_d04_015",
+          "type": "kanji",
+          "kanji": "点数",
+          "reading": "てんすう",
+          "english": "score/points",
+          "burmese": "ရမှတ်"
+        },
+        {
+          "id": "kanji_w02_d04_016",
+          "type": "kanji",
+          "kanji": "歩道橋",
+          "reading": "ほどうきょう",
+          "english": "a foot bridge",
+          "burmese": "လူကူးခုံးကျော်တံတား"
+        },
+        {
+          "id": "kanji_w02_d04_017",
+          "type": "kanji",
+          "kanji": "橋",
+          "reading": "はし",
+          "english": "a bridge",
+          "burmese": "တံတား"
+        },
+        {
+          "id": "kanji_w02_d04_018",
+          "type": "kanji",
+          "kanji": "公園",
+          "reading": "こうえん",
+          "english": "a park",
+          "burmese": "ပန်းခြံ"
+        }
+      ]
+    }
+  ]
+}
